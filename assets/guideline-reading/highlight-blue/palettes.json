@@ -1,0 +1,149 @@
+{
+  "method": "Representative screenshot pixel samples and dominant flat colors; gradient circles reconstructed from sampled stops.",
+  "scope": "One shared palette per side; user selected the search screenshot palette.",
+  "selectedPalette": {
+    "pair": "search",
+    "before": {
+      "fill": "linear-gradient(90deg,#004279,#011F51)",
+      "colors": [
+        "#4CC7F4",
+        "#FFFFFF"
+      ],
+      "samples": {
+        "gradientLeft": [
+          60,
+          1400
+        ],
+        "gradientRight": [
+          2800,
+          1400
+        ],
+        "accent": "most frequent cyan: RGB(76,199,244)"
+      },
+      "label": "旧版：蓝色渐变、亮青色与纯白"
+    },
+    "after": {
+      "fill": "#1B2236",
+      "colors": [
+        "#BFAD99",
+        "#FFFFFF"
+      ],
+      "samples": {
+        "background": [
+          100,
+          1400
+        ],
+        "accent": "most frequent beige: RGB(191,173,153)"
+      },
+      "label": "新版：深海军蓝、米砂色与纯白"
+    }
+  },
+  "pairs": [
+    {
+      "pair": "experience",
+      "before": {
+        "fill": "linear-gradient(90deg,#01366A,#002153)",
+        "colors": [
+          "#FFFFFF"
+        ],
+        "samples": {
+          "gradientLeft": [
+            220,
+            440
+          ],
+          "gradientRight": [
+            940,
+            440
+          ]
+        },
+        "label": "旧版：蓝色渐变与纯白"
+      },
+      "after": {
+        "fill": "#1C2236",
+        "colors": [
+          "#F6F5F2"
+        ],
+        "samples": {
+          "background": "most frequent blue background color",
+          "neutral": [
+            1000,
+            100
+          ]
+        },
+        "label": "新版：深海军蓝与暖白"
+      }
+    },
+    {
+      "pair": "search",
+      "before": {
+        "fill": "linear-gradient(90deg,#004279,#011F51)",
+        "colors": [
+          "#4CC7F4",
+          "#FFFFFF"
+        ],
+        "samples": {
+          "gradientLeft": [
+            60,
+            1400
+          ],
+          "gradientRight": [
+            2800,
+            1400
+          ],
+          "accent": "most frequent cyan: RGB(76,199,244)"
+        },
+        "label": "旧版：蓝色渐变、亮青色与纯白"
+      },
+      "after": {
+        "fill": "#1B2236",
+        "colors": [
+          "#BFAD99",
+          "#FFFFFF"
+        ],
+        "samples": {
+          "background": [
+            100,
+            1400
+          ],
+          "accent": "most frequent beige: RGB(191,173,153)"
+        },
+        "label": "新版：深海军蓝、米砂色与纯白"
+      }
+    },
+    {
+      "pair": "contact",
+      "before": {
+        "fill": "linear-gradient(90deg,#002355,#003E74 50%,#002355)",
+        "colors": [
+          "#FFFFFF"
+        ],
+        "samples": {
+          "gradientLeft": [
+            40,
+            172
+          ],
+          "gradientCenter": [
+            616,
+            172
+          ],
+          "gradientRight": [
+            1190,
+            172
+          ]
+        },
+        "label": "旧版：中间较亮的蓝色渐变与纯白"
+      },
+      "after": {
+        "fill": "#1C2236",
+        "colors": [
+          "#F6F5F2"
+        ],
+        "samples": {
+          "background": "most frequent blue background color",
+          "neutral": "most frequent neutral: RGB(246,245,242)"
+        },
+        "label": "新版：深海军蓝与暖白"
+      }
+    }
+  ]
+}

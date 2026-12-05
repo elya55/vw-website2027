@@ -1,0 +1,33 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "source": "slides/assets/video/微交互传递愉悦1.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 8.116666666666667,
+      "playbackFile": "microinteraction-1.mp4",
+      "playbackWidth": 628,
+      "playbackHeight": 356,
+      "removedRightPadding": 12,
+      "originalSha256": "89f6ad07074e0609714a08c4b7d1e541f40bddee44475b39cddd9c13870bb741"
+    },
+    {
+      "id": 2,
+      "source": "slides/assets/video/微交互传递愉悦2.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 6.281666666666666,
+      "playbackFile": "microinteraction-2.mp4",
+      "playbackWidth": 628,
+      "playbackHeight": 356,
+      "removedRightPadding": 12,
+      "originalSha256": "23c9f5bca3c04ad6fcacbcfe02391cd5f4fee92002fefaa49a30f31fa369bcbb"
+    }
+  ],
+  "sources": [
+    "Apple官网",
+    "Apple官网"
+  ],
+  "method": "Only fixed12px black padding at the right edge removed. OriginalMOV files preserved."
+}

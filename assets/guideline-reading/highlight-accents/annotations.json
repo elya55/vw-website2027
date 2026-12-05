@@ -1,0 +1,237 @@
+{
+  "source": "Six user-provided screenshots, unchanged.",
+  "marks": "Editable red dashed SVG overlays in each source image coordinate system.",
+  "figures": [
+    {
+      "name": "campaign",
+      "id": "1c490d46-35cd-47d1-b282-cd26a168ffce",
+      "size": [
+        936,
+        423
+      ],
+      "alt": "促销主视觉：黄色背景与黄色主要按钮",
+      "marks": [
+        {
+          "type": "rect",
+          "x": 668,
+          "y": 24,
+          "width": 262,
+          "height": 376,
+          "rx": 18,
+          "label": "黄色背景区域"
+        },
+        {
+          "type": "ellipse",
+          "cx": 140,
+          "cy": 253,
+          "rx": 77,
+          "ry": 24,
+          "label": "黄色主要按钮"
+        }
+      ]
+    },
+    {
+      "name": "popular-models",
+      "id": "c29a2286-a3ef-4768-8fce-db9f95932a66",
+      "size": [
+        1021,
+        359
+      ],
+      "alt": "热门车型：紫色新品与黄色优惠标签",
+      "marks": [
+        {
+          "type": "ellipse",
+          "cx": 114.5,
+          "cy": 117,
+          "rx": 30,
+          "ry": 19,
+          "label": "紫色新品标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 735.5,
+          "cy": 117,
+          "rx": 74,
+          "ry": 20,
+          "label": "黄色优惠标签"
+        }
+      ]
+    },
+    {
+      "name": "model-overview",
+      "id": "32a8756a-259e-470d-afde-edc1f9ffe262",
+      "size": [
+        1151,
+        737
+      ],
+      "alt": "车型总览：黄色优惠与紫色新品标签",
+      "marks": [
+        {
+          "type": "ellipse",
+          "cx": 339.5,
+          "cy": 133.5,
+          "rx": 28,
+          "ry": 18,
+          "label": "黄色优惠标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 873.5,
+          "cy": 134,
+          "rx": 28,
+          "ry": 18,
+          "label": "紫色新品标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 624.5,
+          "cy": 516.5,
+          "rx": 45,
+          "ry": 20,
+          "label": "紫色新品与黄色优惠标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 850.5,
+          "cy": 38.5,
+          "rx": 24,
+          "ry": 23,
+          "label": "紫色AI入口图标"
+        }
+      ]
+    },
+    {
+      "name": "configurator",
+      "id": "b8703572-28f2-47c4-a0e6-acf6985f3d5a",
+      "size": [
+        2976,
+        1972
+      ],
+      "alt": "车型配置器：紫色新品、黄色补贴与橙色推荐标签",
+      "marks": [
+        {
+          "type": "ellipse",
+          "cx": 1972,
+          "cy": 673,
+          "rx": 69,
+          "ry": 39,
+          "label": "紫色全新标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 2112,
+          "cy": 673,
+          "rx": 94,
+          "ry": 39,
+          "label": "黄色环保补贴标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 1980,
+          "cy": 1553,
+          "rx": 78,
+          "ry": 39,
+          "label": "橙色推荐标签"
+        },
+        {
+          "type": "ellipse",
+          "cx": 2128,
+          "cy": 1553,
+          "rx": 94,
+          "ry": 39,
+          "label": "黄色环保补贴标签"
+        }
+      ]
+    },
+    {
+      "name": "notifications",
+      "id": "acb8305a-e454-4e55-85b9-7e3340c32377",
+      "size": [
+        1154,
+        816
+      ],
+      "alt": "通知栏：紫色通知与黄色补贴提示区域",
+      "marks": [
+        {
+          "type": "rect",
+          "x": 55,
+          "y": 253,
+          "width": 1055,
+          "height": 182,
+          "rx": 16,
+          "label": "紫色桌面通知区域"
+        },
+        {
+          "type": "rect",
+          "x": 55,
+          "y": 440,
+          "width": 301,
+          "height": 99,
+          "rx": 14,
+          "label": "紫色移动通知区域"
+        },
+        {
+          "type": "rect",
+          "x": 55,
+          "y": 544,
+          "width": 1055,
+          "height": 68,
+          "rx": 14,
+          "label": "黄色桌面通知区域"
+        },
+        {
+          "type": "rect",
+          "x": 55,
+          "y": 616,
+          "width": 301,
+          "height": 149,
+          "rx": 14,
+          "label": "黄色移动通知区域"
+        }
+      ]
+    },
+    {
+      "name": "search-states",
+      "id": "6b984331-4927-4f9d-b621-1fc77b97d793",
+      "size": [
+        1262,
+        844
+      ],
+      "alt": "搜索框：橙色焦点与紫色通知状态",
+      "marks": [
+        {
+          "type": "ellipse",
+          "cx": 476.5,
+          "cy": 565,
+          "rx": 130,
+          "ry": 29,
+          "label": "橙色焦点搜索框"
+        },
+        {
+          "type": "ellipse",
+          "cx": 776,
+          "cy": 565,
+          "rx": 130,
+          "ry": 29,
+          "label": "橙色焦点搜索框"
+        },
+        {
+          "type": "ellipse",
+          "cx": 476.5,
+          "cy": 640,
+          "rx": 130,
+          "ry": 29,
+          "label": "橙色输入状态"
+        },
+        {
+          "type": "ellipse",
+          "cx": 476.5,
+          "cy": 714,
+          "rx": 130,
+          "ry": 29,
+          "label": "紫色通知状态"
+        }
+      ]
+    }
+  ]
+}

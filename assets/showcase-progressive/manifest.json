@@ -1,0 +1,33 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "source": "slides/assets/video/渐进式呈现 1.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 22.28,
+      "playbackFile": "progressive-1.mp4",
+      "playbackWidth": 628,
+      "playbackHeight": 356,
+      "removedRightPadding": 12,
+      "originalSha256": "c7052ef7cc0265b9ec19b3b750582a063ff249401bd979066733e882eb2b0e68"
+    },
+    {
+      "id": 2,
+      "source": "slides/assets/video/渐进式呈现 2.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 16.15,
+      "playbackFile": "progressive-2.mp4",
+      "playbackWidth": 626,
+      "playbackHeight": 356,
+      "removedRightPadding": 14,
+      "originalSha256": "a6f24758cee93151d35af9272f52f547946621901b9f3d628c2189605bb3501c"
+    }
+  ],
+  "sources": [
+    "Apple官网",
+    "smart官网"
+  ],
+  "method": "Only fixed black padding at the right edge is removed. OriginalMOV files preserved."
+}
