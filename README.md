@@ -4,6 +4,8 @@
 
 ## 演示
 
+在线演示：[https://elya55.github.io/vw-website2027/](https://elya55.github.io/vw-website2027/)
+
 直接打开 `index.html` 即可离线演示，分享时请保留完整目录。
 
 也可以在本目录启动静态服务：
@@ -13,6 +15,12 @@ python3 -m http.server 8871
 ```
 
 然后访问 `http://localhost:8871/`。
+
+## 发布
+
+GitHub Pages 从 `main` 分支的根目录自动发布。更新本项目文件并推送到 `main` 后，等待 [Actions 部署](https://github.com/elya55/vw-website2027/actions)成功，在线演示即会更新。
+
+根目录的 `.nojekyll` 用于直接发布静态文件，保留图片、字体与视频的原始路径。
 
 ## 目录
 
