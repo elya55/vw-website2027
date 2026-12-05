@@ -1,0 +1,68 @@
+{
+  "figures": [
+    {
+      "file": "offers-before.png",
+      "sourceAttachment": "a6c395c4-18b0-432c-9fd4-36cf5f327984",
+      "width": 892,
+      "height": 668,
+      "role": "Before：服务入口与当前优惠"
+    },
+    {
+      "file": "offers-after.png",
+      "sourceAttachment": "720bb31f-6555-4245-86e2-3d227e2fff31",
+      "width": 896,
+      "height": 659,
+      "role": "After：服务入口与当前优惠"
+    },
+    {
+      "file": "button-after.png",
+      "sourceAttachment": "26a02c0c-e510-484b-8e67-48fd4337a539",
+      "width": 1335,
+      "height": 765,
+      "role": "After：Button 的 hover 与 focus 状态"
+    },
+    {
+      "file": "stretched-button-after.png",
+      "sourceAttachment": "e977eb28-5643-4343-932f-df2142a3db64",
+      "width": 1162,
+      "height": 572,
+      "role": "After：Stretched Button 的 hover 与 focus 状态"
+    },
+    {
+      "file": "charging-before.png",
+      "sourceAttachment": "e4b7e32c-c7f6-47eb-9cf8-507826b439c2",
+      "width": 876,
+      "height": 574,
+      "role": "Before：充电时间模拟器"
+    },
+    {
+      "file": "charging-after.png",
+      "sourceAttachment": "e4554f1d-470b-4db2-b537-fa49a98a0a83",
+      "width": 873,
+      "height": 609,
+      "role": "After：充电时间模拟器"
+    },
+    {
+      "file": "button-reference.png",
+      "sourceAttachment": "2d42a58e-c66f-4da6-8750-751cbc0b3587",
+      "width": 307,
+      "height": 946,
+      "role": "Button 与 Stretched Button 完整规范截图"
+    }
+  ],
+  "pairs": [
+    [
+      "offers-before.png",
+      "offers-after.png"
+    ],
+    [
+      "charging-before.png",
+      "charging-after.png"
+    ]
+  ],
+  "afterOnly": [
+    "button-after.png",
+    "stretched-button-after.png"
+  ],
+  "reference": "button-reference.png"
+}

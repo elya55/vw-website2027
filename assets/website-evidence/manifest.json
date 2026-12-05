@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-05",
+  "url": "https://www.vw.com.cn/",
+  "method": "Desktop browser screenshots; native region screenshots for individual modules. User supplied Li Auto reference preserved in full. Heuristic review; no conversion claims.",
+  "files": [
+    {
+      "file": "action.jpg",
+      "size": [
+        670,
+        225
+      ],
+      "sha256": "a1a80c1b115603b9485c78c90f2f097a7fef3d9670b5db8158bc599ab2f88272"
+    },
+    {
+      "file": "categories.jpg",
+      "size": [
+        1550,
+        650
+      ],
+      "sha256": "8c3635161658d691abca7ca52cc2690a57bde9e08bf5932c3312e409f05b61ad"
+    },
+    {
+      "file": "dealer-tool.jpg",
+      "size": [
+        85,
+        95
+      ],
+      "sha256": "6474eba4c681e04a46c3d85051f74a687fc29f7801353103a008aebc306ade76"
+    },
+    {
+      "file": "home.jpg",
+      "size": [
+        1804,
+        1267
+      ],
+      "sha256": "a77693997b8541257af3be670e4d173ba64ae6e755685db39d85cb9aac029c68"
+    },
+    {
+      "file": "li-auto-reference.png",
+      "size": [
+        3018,
+        1722
+      ],
+      "sha256": "499af5785d0a3ec6ca1094ecc43de5603eaccd4348dc108bba3a3a951fd76242"
+    },
+    {
+      "file": "life.jpg",
+      "size": [
+        1545,
+        875
+      ],
+      "sha256": "6933775aba0784c6bff1cee2b4ff4b9c2870e31a3f45c929ce256ca71b27be06"
+    },
+    {
+      "file": "search.jpg",
+      "size": [
+        820,
+        455
+      ],
+      "sha256": "51f55db4f863fef63c3c8f37e7280cb7efaadc6ac892bf97b9ef13849e94dfad"
+    },
+    {
+      "file": "technology.jpg",
+      "size": [
+        1035,
+        410
+      ],
+      "sha256": "63d3a0a74fa3b24fc2473acb4cf2588e957b14157397709e2b01502ccdb1a060"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "videos": [
+    {
+      "id": 1,
+      "source": "slides/assets/video/吸引注意力 1.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 6.7283333333333335,
+      "originalSha256": "c7cd0c8cd443d8f8c50e4e9c893d5a38b738ea1ad822c367c6a06275555ff9b1",
+      "playbackFile": "attention-1.mp4"
+    },
+    {
+      "id": 2,
+      "source": "slides/assets/video/吸引注意力 2.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 10.616666666666667,
+      "originalSha256": "a2b7ae2d24566b95408d97832cd4343d732b4c6f65d3288f03d162bf3c750d4b",
+      "playbackFile": "attention-2.mp4"
+    },
+    {
+      "id": 3,
+      "source": "slides/assets/video/吸引注意力 3.mov",
+      "width": 640,
+      "height": 356,
+      "duration": 3.025,
+      "originalSha256": "4d975157ef82b88e89976a859312f1081e758e33fa99569602968b27fae7b6f5",
+      "playbackFile": "attention-3.mp4"
+    }
+  ],
+  "playbackCrop": {
+    "source": [
+      640,
+      356
+    ],
+    "display": [
+      628,
+      356
+    ],
+    "removedRightPadding": 12,
+    "redAnnotation": false
+  }
+}

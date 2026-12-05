@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>18 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide fbpage active">
+  <div class="fbgrain"></div>
+  <div class="fbwrap">
+    <div class="fbhead rv">
+      <div class="fbhl"><span class="fbdot"></span><span>TOPX <small>N+</small> 创新案例</span></div>
+      <div class="fbbadge"><span class="pill">N+</span><span>TOPTrain · 设计培训</span><span style="opacity:.5;">·</span><span class="en">Workshop / Coaching</span></div>
+    </div>
+
+    <div class="fbstage rv">
+      <div class="sc-aipill"><span class="plus">+AI</span><span>Workflow</span></div>
+      <div class="scrails">
+        <div class="scrail">
+          <div class="scscroller" data-static="1">
+            <div class="sctrack">
+              <div class="scitem scbrand" style="--h:178px"><div class="big">TOPTrain</div><div class="sub">设计管理 · 设计培训 · 设计战略</div></div>
+              <div class="scitem" style="--h:178px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/1.png" alt="TOPTrain 1"></div>
+              <div class="scitem" style="--h:178px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/3.png" alt="TOPTrain 3"></div>
+              <div class="scitem" style="--h:178px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/2.png" alt="TOPTrain 2"></div>
+            </div>
+          </div>
+        </div>
+        <div class="scrail">
+          <div class="scscroller" data-speed="0.055">
+            <div class="sctrack">
+              <div class="scitem" style="--h:176px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/6.png" alt="TOPTrain 6"></div>
+              <div class="scitem" style="--h:166px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/5.png" alt="TOPTrain 5"></div>
+              <div class="scitem" style="--h:182px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/7.png" alt="TOPTrain 7"></div>
+              <div class="scitem" style="--h:170px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/8.png" alt="TOPTrain 8"></div>
+              <div class="scitem" style="--h:178px"><img src="../assets/topx-import/images/topx-about/assets/topx/Train/2.png" alt="TOPTrain 2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fbfoot rv">
+      <div class="fbcap"><span class="fbcdot"></span><div><b>TOPTrain</b>：围绕真实业务场景，以工作坊/训练营的形式沉淀方法论与交付能力；结合 AI 进行内容生成、案例拆解与练习反馈，提升团队协同与落地效率。</div></div>
+      <div class="fbbrand"><span>APP Design Agency Exchange</span><span class="pg">09</span></div>
+    </div>
+  </div>
+</section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+  }
+});
+(function(){
+  var sc=document.querySelector('.scscroller[data-speed]');
+  if(!sc)return;
+  var track=sc.querySelector('.sctrack');
+  [].slice.call(track.children).forEach(function(n){track.appendChild(n.cloneNode(true));});
+  var speed=parseFloat(sc.getAttribute('data-speed')||'0.055'),x=0,last=performance.now(),paused=false;
+  sc.addEventListener('mouseenter',function(){paused=true;});
+  sc.addEventListener('mouseleave',function(){paused=false;});
+  function tick(t){
+    var dt=Math.min(48,t-last);last=t;
+    if(!paused)x+=speed*dt;
+    var half=track.scrollWidth/2;
+    if(half>0){x=((x%half)+half)%half;track.style.transform='translate3d('+(-x)+'px,0,0)';}
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+
+<!-- Original source page 18; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-18",
+  "title": "案例 · 培训 & AI 分享",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 12,
+  "total": 79,
+  "sourcePage": 18,
+  "source": "VW-Brand/ppt/index.html 第18页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第18页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

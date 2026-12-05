@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>13 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide light au-bg active">
+    <div class="pad">
+      <div class="chead rv">
+        <div class="lt"><div class="eyebrow">01 / CAPABILITY · 服务能力矩阵</div><h2>六大服务品牌 · 全程 AI 增强</h2></div>
+        <div class="pg">01 — WHAT WE DO</div>
+      </div>
+      <div class="cbody"><div class="svc">
+        <div class="svccell rv">
+          <span class="pill">AI-Enhanced UX</span>
+          <div class="code">TOPUX/UI</div><h4>交互 &amp; 视觉设计</h4>
+          <div class="tags"><span>体验诊断</span><span>产品战略</span><span>交互设计</span><span>用户研究</span><span>UI 系统</span></div>
+          <div class="aidesc">AI 辅助用户研究与语义聚类，<b>AIGC 视觉概念探索</b>，UI 素材批量生成，研究效率提升 60%+。</div>
+        </div>
+        <div class="svccell rv">
+          <span class="pill">+ AI Agent</span>
+          <div class="code">TOPSD</div><h4>服务设计 &amp; Agent</h4>
+          <div class="tags"><span>服务战略</span><span>场景分析</span><span>体验流程</span><span>触点规划</span></div>
+          <div class="aidesc"><b>AI Agent 辅助</b>服务流程规划，多场景路径模拟，触点优化建议智能生成。</div>
+        </div>
+        <div class="svccell rv">
+          <span class="pill">+ AI Ops</span>
+          <div class="code">TOPBD</div><h4>品牌 &amp; 商业设计</h4>
+          <div class="tags"><span>品牌定义</span><span>VI 设计</span><span>IP 设计</span><span>运营设计</span><span>战略提案</span></div>
+          <div class="aidesc">品牌概念多方向<b>快速探索</b>，AI Ops 赋能运营内容批量生产，提案文档 AI 辅助生成。</div>
+        </div>
+        <div class="svccell rv">
+          <span class="pill">+ AI Growth Tools</span>
+          <div class="code">TOPUG</div><h4>用户增长 &amp; AI-Ops</h4>
+          <div class="tags"><span>增长诊断</span><span>增长策略</span><span>增长工具</span><span>用户运营</span><span>AARRR</span></div>
+          <div class="aidesc">AI <b>增长模型构建</b>，LLM 驱动用户智能分层，数据归因与 A/B 策略推荐自动化。</div>
+        </div>
+        <div class="svccell rv">
+          <span class="pill">+ AI Workflow</span>
+          <div class="code">TOPTrain</div><h4>培训 &amp; AI 分享</h4>
+          <div class="tags"><span>设计管理</span><span>设计思维</span><span>设计战略</span><span>AI 工作坊</span></div>
+          <div class="aidesc">AI 设计工作流<b>实战课程</b>，生成式 AI 落地方法论，企业 AI 转型能力建设体系。</div>
+        </div>
+        <div class="svccell rv">
+          <span class="pill">+ AIGC Creative</span>
+          <div class="code">TOPArt</div><h4>创意 &amp; AIGC</h4>
+          <div class="tags"><span>插画设计</span><span>礼品设计</span><span>文创设计</span><span>创意内容</span><span>品牌活动</span></div>
+          <div class="aidesc">AIGC 辅助创意探索与<b>批量内容生产</b>，人机协作插画流程，产能效率 3–5×。</div>
+        </div>
+      </div></div>
+    </div>
+    <div class="cfoot"><span>APP Design Agency Exchange</span></div>
+  </section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+    sl.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,o={v:0};gsap.fromTo(o,{v:0},{v:end,duration:1.1,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v);}});});
+    var sc=sl.querySelectorAll('[data-scan],[data-scan2]');
+    if(sc.length)gsap.to(sc,{top:720,duration:4.5,repeat:-1,ease:'none'});
+  }
+});
+</script>
+
+<!-- Original source page 13; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-13",
+  "title": "六大服务品牌 · 全程 AI 增强",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 7,
+  "total": 79,
+  "sourcePage": 13,
+  "source": "VW-Brand/ppt/index.html 第13页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第13页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

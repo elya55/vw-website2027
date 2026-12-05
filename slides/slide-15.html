@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>21 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>
+/* ===== P15 国际荣誉 · 全屏沿用参考 P18（黄色改蓝渐变）===== */
+.awpage{position:absolute;inset:0;overflow:hidden;
+  background:
+    radial-gradient(1200px 620px at 76% 22%, rgba(125,143,200,.12) 0%, rgba(0,0,0,0) 55%),
+    radial-gradient(980px 520px at 14% 20%, rgba(64,82,112,.30) 0%, rgba(0,0,0,0) 58%),
+    linear-gradient(180deg,#0b1426 0%,#070c17 100%);
+  font-family:var(--cn);}
+.awp-grain{position:absolute;inset:-20%;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");opacity:.07;mix-blend-mode:overlay;pointer-events:none;transform:rotate(7deg);}
+
+.awp-wrap{position:absolute;inset:0;padding:30px 44px 24px;display:grid;grid-template-rows:auto 1fr auto;gap:14px;z-index:2;}
+
+.awp-header{display:flex;align-items:center;justify-content:space-between;gap:18px;}
+.awp-hl{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.92);font-weight:700;letter-spacing:.02em;}
+.awp-hl small{color:var(--gold);font-weight:700;letter-spacing:.12em;}
+.awp-dot{width:10px;height:10px;border-radius:50%;border:2px solid #7f91c4;box-shadow:0 0 0 5px rgba(127,145,196,.14);}
+.awp-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid rgba(127,145,196,.38);background:rgba(127,145,196,.10);color:rgba(255,255,255,.9);font-weight:700;font-family:var(--cn);}
+.awp-badge .pill{font-family:var(--mono);font-size:11px;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.82);}
+.awp-badge .strong{font-family:var(--en);font-style:italic;font-weight:800;color:rgba(255,255,255,.94);}
+
+.awp-stage{position:relative;border-radius:22px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08);box-shadow:0 18px 44px rgba(0,0,0,.40);overflow:hidden;padding:16px;}
+.awp-stageBg{position:absolute;inset:0;background:url('../assets/topx-import/images/topx-about/assets/topx/Award/3-web.png') center/cover no-repeat;transform:scale(1.02);z-index:0;}
+.awp-stageBg::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 520px at 18% 30%, rgba(6,11,23,.60) 0%, rgba(6,11,23,0) 62%),linear-gradient(90deg, rgba(7,13,25,.78) 0%, rgba(9,17,34,.34) 44%, rgba(64,82,112,.16) 100%);}
+
+.awp-panel{position:absolute;left:18px;top:18px;bottom:18px;width:520px;display:flex;flex-direction:column;gap:16px;padding:24px;border-radius:18px;border:1px solid rgba(127,145,196,.20);background:linear-gradient(160deg,rgba(10,22,42,.86),rgba(7,12,23,.82));backdrop-filter:blur(6px);box-shadow:0 18px 44px rgba(0,0,0,.45);z-index:2;}
+
+.awp-kTop{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.86);font-weight:700;letter-spacing:.02em;}
+.awp-ring{width:18px;height:18px;border-radius:50%;border:2px solid #7f91c4;box-shadow:0 0 0 6px rgba(127,145,196,.14);flex:none;}
+.awp-ttl{display:flex;align-items:baseline;gap:8px;}
+.awp-ttl b{font-family:var(--mono);font-size:20px;letter-spacing:.01em;color:#9caadb;}
+.awp-ttl span{font-size:13px;color:rgba(255,255,255,.86);letter-spacing:.06em;}
+
+.awp-title{line-height:1;}
+.awp-word{position:relative;display:inline-block;padding:10px 16px 12px;border-radius:14px;isolation:isolate;
+  font-family:var(--en);font-style:italic;font-weight:800;font-size:72px;letter-spacing:-.02em;line-height:1;
+  background:linear-gradient(95deg,#5e75b2 0%,#d6def4 48%,#7f91c4 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.awp-word::before{content:"";position:absolute;left:-14px;right:-14px;top:-14px;bottom:-10px;background:url('../assets/topx-import/images/topx-about/assets/topx/Award/1-web.png') center/cover no-repeat;opacity:.30;border-radius:16px;z-index:-2;}
+.awp-word::after{content:"";position:absolute;left:-14px;right:-14px;top:-14px;bottom:-10px;background:linear-gradient(180deg, rgba(6,11,23,.30), rgba(6,11,23,.60));border:1px solid rgba(127,145,196,.18);border-radius:16px;z-index:-1;}
+.awp-sub{margin-top:10px;color:rgba(255,255,255,.78);font-size:13px;font-weight:700;letter-spacing:.10em;}
+
+.awp-strip{margin-top:auto;border-radius:14px;border:1px solid rgba(255,255,255,.10);background:rgba(0,0,0,.22);overflow:hidden;}
+.awp-strip img{width:100%;max-width:100%;height:200px;margin:0 auto;object-fit:contain;object-position:center;display:block;background:rgba(0,0,0,.18);}
+.awp-stripcap{padding:11px 13px;color:rgba(255,255,255,.74);font-size:12px;line-height:1.55;font-weight:500;border-top:1px solid rgba(255,255,255,.10);}
+
+.awp-footer{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;}
+.awp-cap{max-width:900px;display:flex;gap:10px;align-items:flex-start;color:rgba(255,255,255,.62);font-size:12px;line-height:1.55;font-weight:500;}
+.awp-cap b{color:rgba(255,255,255,.86);font-weight:700;}
+.awp-cdot{width:8px;height:8px;border-radius:50%;background:#7f91c4;margin-top:6px;box-shadow:0 0 0 4px rgba(127,145,196,.16);flex:none;}
+.awp-brand{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.6);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;}
+.awp-brand .pg{font-family:var(--mono);font-size:16px;font-weight:700;color:rgba(255,255,255,.74);}
+</style>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide awpage active">
+  <div class="awp-grain"></div>
+  <div class="awp-wrap">
+    <div class="awp-header rv">
+      <div class="awp-hl"><span class="awp-dot"></span><span>TOPX <small>N+</small> 品牌实力</span></div>
+      <div class="awp-badge"><span class="pill">N+</span><span>TOPN+ 国际荣誉</span><span style="opacity:.5;">·</span><span class="strong">Awards</span></div>
+    </div>
+
+    <div class="awp-stage rv">
+      <div class="awp-stageBg" aria-hidden="true"></div>
+      <div class="awp-panel" id="awPanel">
+        <div class="awp-kTop">
+          <span class="awp-ring" aria-hidden="true"></span>
+          <div class="awp-ttl"><b>TOPN+</b><span>国际荣誉</span></div>
+        </div>
+        <div>
+          <div class="awp-title"><span class="awp-word">Awards</span></div>
+          <div class="awp-sub">获奖多项国际顶尖设计奖项</div>
+        </div>
+        <div class="awp-strip">
+          <img src="../assets/topx-import/images/topx-about/assets/topx/Award/2.png" alt="Award highlights strip">
+          <div class="awp-stripcap">立足国际视野，斩获多项全球顶级设计奖项，用世界级荣誉背书，定义行业创新标杆。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="awp-footer rv">
+      <div class="awp-cap"><span class="awp-cdot"></span><div><b>奖项背书</b>：覆盖 iF、Red Dot、IDA、Muse、IAI、London Design 等多项国际奖项体系，持续输出高标准设计成果。</div></div>
+      <div class="awp-brand"><span>APP Design Agency Exchange</span><span class="pg">12</span></div>
+    </div>
+  </div>
+</section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+  }
+});
+</script>
+
+<!-- Original source page 21; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-21",
+  "title": "TOPN+ 国际荣誉",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 15,
+  "total": 79,
+  "sourcePage": 21,
+  "source": "VW-Brand/ppt/index.html 第21页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第21页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>63 · 竞品亮点：showcase1 - 引导注意力设计</title><link rel="icon" href="../assets/vw-logo.png"><link rel="stylesheet" href="../styles/orbital.css"><style>
+html,body,#slide-canvas,#showcase-apple-attention{background:#1e1e1e}
+#showcase-apple-attention .page-head h1{font-size:32px;line-height:1.25}
+.attention-example{position:absolute;margin:0;width:450px}
+.attention-example figcaption{font-size:11px;line-height:18px;color:#9b9b9b;text-align:center;margin-bottom:8px;letter-spacing:.03em}
+.example-1{left:40px;top:94px}.example-2{left:40px;top:390px}.example-3{left:550px;top:170px;width:690px}
+.attention-media{position:relative;width:100%;border-radius:10px;line-height:0;background:#101010}
+.attention-media video{display:block;width:100%;height:auto;max-width:none;max-height:none;object-fit:contain;border-radius:10px}
+.attention-takeaway{position:absolute;margin:0;font-size:10px;line-height:16px;color:#b1b1b1;text-align:center;font-weight:400}
+.attention-colour-caption{left:40px;top:658px;width:450px}.attention-motion-caption{left:550px;top:606px;width:690px}
+#showcase-apple-attention .foot{color:#8c8c8c}
+</style></head><body><div id="slide-canvas"><section class="slide active" id="showcase-apple-attention" aria-label="第63页 竞品亮点：showcase1 - 引导注意力设计"><img class="brand-topx" src="../assets/topx-logo-white.png" alt="TOPX"><header class="page-head"><h1>竞品亮点：showcase1 - 引导注意力设计</h1></header><figure class="attention-example example-1"><figcaption>eg.Apple官网</figcaption><div class="attention-media"><video src="../assets/apple-attention/attention-1.mp4" poster="../assets/apple-attention/attention-1-poster.jpg" width="628" height="356" muted loop playsinline controls preload="metadata" aria-label="Apple 官网引导注意力设计视频 1"></video></div></figure><figure class="attention-example example-2"><div class="attention-media"><video src="../assets/apple-attention/attention-2.mp4" poster="../assets/apple-attention/attention-2-poster.jpg" width="628" height="356" muted loop playsinline controls preload="metadata" aria-label="Apple 官网引导注意力设计视频 2"></video></div></figure><figure class="attention-example example-3"><figcaption>eg.Apple官网</figcaption><div class="attention-media"><video src="../assets/apple-attention/attention-3.mp4" poster="../assets/apple-attention/attention-3-poster.jpg" width="628" height="356" muted loop playsinline controls preload="metadata" aria-label="Apple 官网引导注意力设计视频 3"></video></div></figure><p class="attention-takeaway attention-colour-caption">用颜色引导注意力</p><p class="attention-takeaway attention-motion-caption">用动效引导注意力</p><footer class="foot"><span>TOPX × VOLKSWAGEN CHINA</span><span>63 / 79</span></footer></section></div><script type="application/json" id="slide-meta">{
+  "id": "showcase-apple-attention",
+  "title": "竞品亮点：showcase1 - 引导注意力设计",
+  "chapter": "02 / 解构",
+  "time": 45,
+  "notes": [
+    "用户提供的三个 Apple 官网录屏，按附件顺序展示。原始MOV完整保留在assets/video，演示用MP4仅去除源文件右侧12像素黑色留边，显示画面628×356。",
+    "视频1展示彩色产品卡片与横向浏览；视频2展示不同内容模块的色块与视觉对比。这些片段作为引导注意力的设计案例展示，不对转化效果作定量判断。",
+    "视频3在右侧放大展示，移除红色虚线标注。左侧两例共同标注“用颜色引导注意力”，右侧标注“用动效引导注意力”。左右案例来源均标注eg.Apple官网，第二个视频不单列编号。",
+    "进入本页时三个静音视频循环播放，可分别通过原生控件暂停或拖动进度；离开本页自动暂停，返回后继续。容器匹配去除留边后的有效画面比例，不拉伸网页内容。"
+  ],
+  "source": "用户提供：吸引注意力 1.mov、吸引注意力 2.mov、吸引注意力 3.mov；均为Apple官网设计录屏。",
+  "number": 63,
+  "total": 79
+}</script><script src="../scripts/slide.js"></script><script>
+(() => {
+ const videos=[...document.querySelectorAll('.attention-media video')];let active=parent===window;
+ const sync=()=>videos.forEach(v=>{v.muted=true;if(active&&!document.hidden)v.play().catch(()=>{});else v.pause()});
+ videos.forEach(v=>v.addEventListener('loadedmetadata',sync,{once:true}));
+ addEventListener('message',e=>{if(e.source===parent&&e.data?.type==='deck-active'){active=!!e.data.active;sync()}});
+ addEventListener('visibilitychange',sync);addEventListener('pagehide',()=>videos.forEach(v=>v.pause()));
+ document.addEventListener('keydown',e=>{if(e.target.closest('video'))e.stopImmediatePropagation()},true);
+ sync();
+})();
+</script></body></html>

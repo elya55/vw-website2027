@@ -1,0 +1,41 @@
+{
+  "source": "brand-primary-color-reference.png",
+  "displayReference": "brand-primary-colours-en.png",
+  "method": "Named families and actual screenshot color samples, abstracted as gradients.",
+  "colors": [
+    {
+      "name": "数字钴蓝",
+      "english": "Digital Cobalt",
+      "token": "digitalCobalt",
+      "stops": [
+        "#E7E8EA",
+        "#7E838F",
+        "#383F51",
+        "#1B2236",
+        "#11192E"
+      ]
+    },
+    {
+      "name": "新地平线",
+      "english": "New Horizon",
+      "token": "newHorizon",
+      "stops": [
+        "#FEFDFD",
+        "#EBE5DC",
+        "#BFAD99",
+        "#997F67"
+      ]
+    },
+    {
+      "name": "琥珀色",
+      "english": "Amber",
+      "token": "amber",
+      "stops": [
+        "#FEF3E6",
+        "#F8C68C",
+        "#F08203",
+        "#9D5502"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "targetPage": 57,
+  "targetId": "guideline",
+  "mainDeckUnchanged": false,
+  "source": "用户提供的德文设计规范英文/中文截图",
+  "principles": [
+    {
+      "zh": "清晰",
+      "en": "Clarity",
+      "topxTranslation": "用明确层级和反馈，让信息与操作一眼可懂。"
+    },
+    {
+      "zh": "一致",
+      "en": "Consistency",
+      "topxTranslation": "统一颜色、字体、组件与交互行为。"
+    },
+    {
+      "zh": "简洁",
+      "en": "Simplicity",
+      "topxTranslation": "减少冗余，让每个元素都有明确用途。"
+    },
+    {
+      "zh": "目标导向",
+      "en": "Purpose driven",
+      "topxTranslation": "围绕单一任务或信息组织内容，降低认知负担。"
+    },
+    {
+      "zh": "引导注意力",
+      "en": "Guide attention",
+      "topxTranslation": "用视觉线索与适度动效，在恰当时刻突出重点。"
+    },
+    {
+      "zh": "渐进式呈现",
+      "en": "Progressive disclosure",
+      "topxTranslation": "先呈现核心信息，在需要时展开细节。"
+    },
+    {
+      "zh": "微交互传递愉悦",
+      "en": "Joy through micro-interactions",
+      "topxTranslation": "以即时、克制的反馈确认操作，传递品牌温度。"
+    }
+  ],
+  "brandValues": [
+    {
+      "value": "可靠",
+      "valueEnglish": "Reliability",
+      "tone": "坦诚真挚",
+      "toneEnglish": "Disarmingly honest"
+    },
+    {
+      "value": "关怀",
+      "valueEnglish": "Caring",
+      "tone": "以人为本",
+      "toneEnglish": "Genuinely human"
+    },
+    {
+      "value": "启发",
+      "valueEnglish": "Inspiration",
+      "tone": "细腻共情",
+      "toneEnglish": "Surprisingly sensitive"
+    }
+  ],
+  "visual": "外三角=三项品牌价值与调性；内七轴雷达=网页设计原则；非量化评分",
+  "options": [
+    {
+      "option": 1,
+      "pages": 1,
+      "viewer": "option-1-deck.html?slide=57"
+    },
+    {
+      "option": 2,
+      "pages": 2,
+      "viewer": "option-2-deck.html?slide=57"
+    }
+  ],
+  "selected": 1,
+  "appliedPage": 57
+}

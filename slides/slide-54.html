@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>60 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>
+.aid-body{flex:1;min-height:0;display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:stretch;}
+.aid-video-col{display:flex;flex-direction:column;gap:10px;min-height:0;}
+.aid-videobox{position:relative;flex:1;min-height:0;border-radius:14px;overflow:hidden;background:#0b0f14;border:1px solid var(--l-line);box-shadow:0 20px 44px rgba(10,21,38,.18);}
+.aid-videobox video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;background:#0b0f14;}
+.aid-caption{text-align:center;font-size:12.5px;font-weight:700;color:#2c3a39;letter-spacing:.01em;}
+.aid-side{display:flex;flex-direction:column;gap:16px;min-height:0;overflow:hidden;justify-content:center;}
+.aid-h1{font-family:var(--en);font-weight:800;font-size:16px;color:#14181f;letter-spacing:-.005em;}
+.aid-block{display:flex;flex-direction:column;gap:7px;border:1px solid var(--l-line);border-radius:10px;padding:12px 14px;background:var(--l-soft);}
+.aid-block.prereq{border-left:3px solid var(--teal);}
+.aid-block.cap{border-left:3px solid #1a7a4c;}
+.aid-block.oos{border-left:3px solid var(--red);}
+.aid-h2{display:flex;align-items:center;gap:6px;font-weight:800;font-size:12.5px;letter-spacing:.01em;}
+.aid-block.prereq .aid-h2{color:var(--teal);}
+.aid-block.cap .aid-h2{color:#1a7a4c;}
+.aid-block.oos .aid-h2{color:var(--red);}
+.aid-list{list-style:none;display:flex;flex-direction:column;gap:6px;}
+.aid-list li{font-size:11px;line-height:1.5;color:#3b4645;position:relative;padding-left:13px;}
+.aid-list li::before{content:"\2013";position:absolute;left:0;color:var(--gold-d);font-weight:900;}
+.aid-list b{color:#14181f;font-weight:700;}
+.aid-list .lk{color:#3568c9;font-weight:700;}
+</style>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide light active">
+    <div class="pad">
+      <div class="chead rv">
+        <div class="lt"><div class="eyebrow">CASE · ID. UNYX AI DEMO</div><h2>TOPX – ID. UNYX 智能 AI 生成页面系统</h2></div>
+        <div class="pg">DEMO — AI-POWERED PAGE BUILDING</div>
+      </div>
+      <div class="cbody"><div class="aid-body">
+        <div class="aid-video-col rv">
+          <div class="aid-videobox">
+            <video src="../assets/topx-import/images/topx-about/image/showcase2/video/AIdesignsystem.mp4" controls preload="metadata" playsinline></video>
+          </div>
+          <div class="aid-caption">Demo: Boosting 2B &amp; 2E Design Efficiency via AI Tools</div>
+        </div>
+        <div class="aid-side rv">
+          <div class="aid-h1">Demo Overview: Scope &amp; Prerequisites</div>
+          <div class="aid-block prereq">
+            <div class="aid-h2">🔧 Prerequisites</div>
+            <ul class="aid-list">
+              <li><b>Preset Design Skills</b>: Requires pre-defined <span class="lk">CSS styles</span>, <span class="lk">component libraries</span>, and layout specifications (<span class="lk">Design Tokens</span>).</li>
+            </ul>
+          </div>
+          <div class="aid-block cap">
+            <div class="aid-h2">✅ Capabilities (Implemented)</div>
+            <ul class="aid-list">
+              <li><b>Frontend UI Generation</b>: Rapidly generates standard-compliant HTML/React code based on natural language.</li>
+              <li><b>Basic Task Flow</b>: Complete UX task workflows.</li>
+            </ul>
+          </div>
+          <div class="aid-block oos">
+            <div class="aid-h2">❌ Out of Scope (To Be Developed)</div>
+            <ul class="aid-list">
+              <li><b>Backend &amp; APIs</b>: Currently uses Mock data; excludes server setup, database, and real API integration.</li>
+              <li><b>Complex Requirements</b>: Must be finalized through multi-department alignment before being used as AI prompts.</li>
+            </ul>
+          </div>
+        </div>
+      </div></div>
+    </div>
+    <div class="cfoot"><span>APP Design Agency Exchange</span></div>
+  </section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+  }
+});
+function pauseDeckMedia(){
+  document.querySelectorAll('video,audio').forEach(function(m){m.pause();});
+}
+window.addEventListener('message',function(e){
+  if(e.data&&e.data.type==='deck-pause-media')pauseDeckMedia();
+});
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden)pauseDeckMedia();
+});
+</script>
+
+<!-- Original source page 60; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-60",
+  "title": "ID.UNYX AI Demo · 智能生成页面演示",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 54,
+  "total": 79,
+  "sourcePage": 60,
+  "source": "VW-Brand/ppt/index.html 第60页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第60页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

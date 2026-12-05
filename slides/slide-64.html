@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>64 · 竞品亮点：showcase2 - 渐进式呈现设计</title><link rel="icon" href="../assets/vw-logo.png"><link rel="stylesheet" href="../styles/orbital.css"><style>
+html,body,#slide-canvas,#showcase-progressive{background:#1e1e1e}
+#showcase-progressive .page-head h1{font-size:32px;line-height:1.25}
+.progressive-example{position:absolute;top:183px;width:580px;margin:0}
+.progressive-example.example-1{left:40px}.progressive-example.example-2{left:660px}
+.progressive-example figcaption{font-size:11px;line-height:18px;text-align:center;color:#9b9b9b;margin-bottom:12px;letter-spacing:.03em}
+.progressive-media{width:100%;line-height:0;border-radius:10px;background:#101010}
+.progressive-media video{display:block;width:100%;height:auto;max-width:none;max-height:none;object-fit:contain;border-radius:10px}
+.progressive-caption{position:absolute;left:40px;right:40px;top:575px;margin:0;font-size:10px;line-height:16px;color:#898989;text-align:center;font-weight:400}
+#showcase-progressive .foot{color:#8c8c8c}
+</style></head><body><div id="slide-canvas"><section class="slide active" id="showcase-progressive" aria-label="第64页 竞品亮点：showcase2 - 渐进式呈现设计"><img class="brand-topx" src="../assets/topx-logo-white.png" alt="TOPX"><header class="page-head"><h1>竞品亮点：showcase2 - 渐进式呈现设计</h1></header><figure class="progressive-example example-1"><figcaption>eg.Apple官网</figcaption><div class="progressive-media"><video src="../assets/showcase-progressive/progressive-1.mp4" poster="../assets/showcase-progressive/progressive-1-poster.jpg" width="628" height="356" muted loop playsinline controls preload="metadata" aria-label="Apple官网渐进式呈现设计视频"></video></div></figure><figure class="progressive-example example-2"><figcaption>eg.smart官网</figcaption><div class="progressive-media"><video src="../assets/showcase-progressive/progressive-2.mp4" poster="../assets/showcase-progressive/progressive-2-poster.jpg" width="626" height="356" muted loop playsinline controls preload="metadata" aria-label="smart官网渐进式呈现设计视频"></video></div></figure><p class="progressive-caption">随浏览分层逐步展开内容，让用户一次聚焦一个重点。</p><footer class="foot"><span>TOPX × VOLKSWAGEN CHINA</span><span>64 / 79</span></footer></section></div><script type="application/json" id="slide-meta">{
+  "id": "showcase-progressive",
+  "title": "竞品亮点：showcase2 - 渐进式呈现设计",
+  "chapter": "02 / 解构",
+  "time": 50,
+  "notes": [
+    "左侧为用户提供的Apple官网录屏“渐进式呈现 1.mov”，右侧为smart官网录屏“渐进式呈现 2.mov”，顺序与附件一致。",
+    "两个案例并列展示滚动过程中的内容渐进呈现。Apple片段按娱乐、连接与技术等内容阶段展开；smart片段在滚动中依次呈现场景、品牌叙事和车型内容。展示可观察到的交互方式，不对业务转化效果作定量判断。",
+    "原始MOV文件完整保留。演示用MP4只去除源文件右侧固定黑色留边，Apple为12像素、smart为14像素；分别以628×356与626×356的有效比例展示，不拉伸页面内容。",
+    "延续前页的深色背景、圆角视频与eg.官网来源标签。两个视频进入该页时静音循环播放，可通过原生控件操作，离页自动暂停。",
+    "视频下方居中说明：随浏览分层逐步展开内容，让用户一次聚焦一个重点。"
+  ],
+  "source": "用户提供：渐进式呈现 1.mov（Apple官网）、渐进式呈现 2.mov（smart官网）。",
+  "number": 64,
+  "total": 79
+}</script><script src="../scripts/slide.js"></script><script>
+(() => {
+ const videos=[...document.querySelectorAll('.progressive-media video')];let active=parent===window;
+ const sync=()=>videos.forEach(v=>{v.muted=true;if(active&&!document.hidden)v.play().catch(()=>{});else v.pause()});
+ videos.forEach(v=>v.addEventListener('loadedmetadata',sync,{once:true}));
+ addEventListener('message',e=>{if(e.source===parent&&e.data?.type==='deck-active'){active=!!e.data.active;sync()}});
+ addEventListener('visibilitychange',sync);addEventListener('pagehide',()=>videos.forEach(v=>v.pause()));
+ document.addEventListener('keydown',e=>{if(e.target.closest('video'))e.stopImmediatePropagation()},true);
+ sync();
+})();
+</script></body></html>

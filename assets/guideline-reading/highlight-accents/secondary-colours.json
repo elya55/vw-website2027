@@ -1,0 +1,37 @@
+{
+  "source": "secondary-colours-reference.png",
+  "original": "secondary-colours-original.tiff",
+  "shade": 60,
+  "colors": [
+    {
+      "name": "红色",
+      "english": "Red",
+      "hex": "#E4002C"
+    },
+    {
+      "name": "绿色",
+      "english": "Green",
+      "hex": "#059640"
+    },
+    {
+      "name": "紫色",
+      "english": "Purple",
+      "hex": "#5B0AA4"
+    },
+    {
+      "name": "群青色",
+      "english": "Ultramarine",
+      "hex": "#0040C5"
+    },
+    {
+      "name": "黄色",
+      "english": "Yellow",
+      "hex": "#FFD100"
+    },
+    {
+      "name": "粉色",
+      "english": "Pink",
+      "hex": "#B82485"
+    }
+  ]
+}

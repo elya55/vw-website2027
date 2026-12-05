@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>14 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide fbpage active">
+  <div class="fbgrain"></div>
+  <div class="fbwrap">
+    <div class="fbhead rv">
+      <div class="fbhl"><span class="fbdot"></span><span>TOPX <small>N+</small> 创新案例</span></div>
+      <div class="fbbadge"><span class="pill">N+</span><span>交互 &amp; 视觉设计</span><span style="opacity:.5;">·</span><span class="en">AI-Enhanced UX</span></div>
+    </div>
+
+    <div class="fbstage rv">
+      <div class="casegrid">
+        <div class="ctl main">
+          <img src="../assets/topx-import/images/topx-about/assets/topx/UXUI/1.png" alt="TOPUX/UI 案例拼图">
+          <div class="fbmask"></div>
+          <div class="fbmtext"><div class="t1">TOPUX/UI</div><div class="t2">Interaction &amp; Visual Design</div></div>
+        </div>
+        <div class="ctl"><img src="../assets/topx-import/images/topx-about/assets/topx/UXUI/2.png" alt="UX/UI case 2"></div>
+        <div class="ctl"><img src="../assets/topx-import/images/topx-about/assets/topx/UXUI/3.png" alt="UX/UI case 3"></div>
+        <div class="ctl"><img src="../assets/topx-import/images/topx-about/assets/topx/UXUI/4.png" alt="UX/UI case 4"></div>
+        <div class="ctl"><img src="../assets/topx-import/images/topx-about/assets/topx/UXUI/5.png" alt="UX/UI case 5"></div>
+        <div class="ctl"><img src="../assets/topx-import/images/topx-about/assets/topx/UXUI/6.png" alt="UX/UI case 6"></div>
+      </div>
+    </div>
+
+    <div class="fbfoot rv">
+      <div class="fbcap"><span class="fbcdot"></span><div><b>交互 &amp; 视觉设计</b>：以「体验诊断 → 概念探索 → 体系化 UI」的交付路径，结合 AIGC 进行方案扩散与素材生产，加速从策略到落地的全流程。</div></div>
+      <div class="fbbrand"><span>APP Design Agency Exchange</span><span class="pg">05</span></div>
+    </div>
+  </div>
+</section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+    var tiles=sl.querySelectorAll('.ctl,.ut,.ot,.arttile');
+    
+  }
+});
+</script>
+
+<!-- Original source page 14; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-14",
+  "title": "案例 · 交互 & 视觉设计",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 8,
+  "total": 79,
+  "sourcePage": 14,
+  "source": "VW-Brand/ppt/index.html 第14页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第14页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Local editing history and operating-system files
+/backups/
+.DS_Store
+._*
+
+# Local secrets and temporary files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp

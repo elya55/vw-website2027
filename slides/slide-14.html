@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>20 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide fbpage active">
+  <div class="fbgrain"></div>
+  <div class="fbwrap">
+    <div class="fbhead rv">
+      <div class="fbhl"><span class="fbdot"></span><span>TOPX <small>N+</small> 团队空间</span></div>
+      <div class="fbbadge"><span class="pill">N+</span><span>TOPX 办公室</span><span style="opacity:.5;">·</span><span class="en">Work &amp; Life</span></div>
+    </div>
+
+    <div class="fbstage rv">
+      <div class="fbcrown" aria-hidden="true"></div>
+      <div class="fbcrownT" aria-hidden="true">
+        <span class="pin"></span>
+        <div class="row"><span class="x">TOPX</span><span class="txt">办公室</span></div>
+      </div>
+      <div class="officem">
+        <div class="ot h"><img src="../assets/topx-import/images/topx-about/assets/topx/office/1.jpeg" alt="TOPX office hero"></div>
+        <div class="ot a"><img src="../assets/topx-import/images/topx-about/assets/topx/office/2.jpeg" alt="TOPX office space"></div>
+        <div class="ot b"><img src="../assets/topx-import/images/topx-about/assets/topx/office/3.jpeg" alt="TOPX office detail"></div>
+        <div class="ot c"><img src="../assets/topx-import/images/topx-about/assets/topx/office/4.jpeg" alt="TOPX office lounge"></div>
+        <div class="ot d"><img src="../assets/topx-import/images/topx-about/assets/topx/office/5.jpeg" alt="TOPX office area"></div>
+      </div>
+    </div>
+
+    <div class="fbfoot rv">
+      <div class="fbcap"><span class="fbcdot"></span><div><b>TOPX 办公室</b>：开放协作与灵感共创的空间，既能专注交付，也能轻松交流与休息。</div></div>
+      <div class="fbbrand"><span>APP Design Agency Exchange</span><span class="pg">11</span></div>
+    </div>
+  </div>
+</section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+    var tiles=sl.querySelectorAll('.ot');
+    
+  }
+});
+</script>
+
+<!-- Original source page 20; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-20",
+  "title": "TOPX 办公室",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 14,
+  "total": 79,
+  "sourcePage": 20,
+  "source": "VW-Brand/ppt/index.html 第20页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第20页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>
