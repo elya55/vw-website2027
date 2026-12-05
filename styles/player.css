@@ -1,0 +1,45 @@
+/* === FIXED 16:9 PLAYER: INSTANT PAGE SWITCHING === */
+:root{--blue:#001e50;--paper:#080e1c;--control:rgba(10,10,10,.96)}
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#141414;color:var(--paper);font-family:'PingFang SC','Microsoft YaHei',sans-serif}
+#viewport{position:fixed;inset:0 0 52px;overflow:hidden;background:#141414}
+#stage{position:absolute;width:1280px;height:720px;transform-origin:0 0;overflow:hidden;background:var(--paper);box-shadow:0 0 0 1px #ffffff14,0 24px 80px #0005}
+#rail{position:absolute;inset:0;width:1280px;height:720px;transition:none}
+.page{position:absolute;inset:0;width:1280px;height:720px;display:none;background:var(--paper);overflow:hidden}
+.page.active{display:block}
+.page iframe{display:block;width:1280px;height:720px;border:0;background:var(--paper)}
+/* === REFERENCE CONTROLS: ARROWS + PAGE COUNTER / QUICK DIRECTORY === */
+#controls{position:fixed;left:0;right:0;bottom:0;height:52px;display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,20px);padding:0 16px;background:var(--control);border-top:1px solid #ffffff14;z-index:20}
+button,a{touch-action:manipulation}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #d1c3ad;outline-offset:3px}
+.nav-arrow,.tool{height:32px;border:1px solid #ffffff2e;background:#ffffff0a;color:#ffffffe0;cursor:pointer;line-height:1;flex-shrink:0}
+.nav-arrow{width:44px;font-size:16px}
+.nav-arrow:hover:not(:disabled),.tool:hover{border-color:#577398;background:#001e505c}
+.nav-arrow:disabled{opacity:.28;cursor:default}
+#quick-jump{position:relative;flex-shrink:0}
+#jump-toggle{height:32px;min-width:92px;padding:0 12px;border:1px solid #ffffff2e;background:#ffffff0a;color:#ffffffd1;cursor:pointer;font:12px/1 ui-monospace,'SF Mono',monospace;letter-spacing:.08em}
+#jump-toggle:hover,#jump-toggle[aria-expanded=true]{border-color:#577398;background:#001e505c;color:#fff}
+#jump-menu{position:absolute;left:50%;bottom:42px;transform:translateX(-50%);width:min(460px,calc(100vw - 32px));max-height:min(62vh,560px);overflow:auto;padding:8px;display:none;background:#0c0c0cf5;border:1px solid #ffffff29;box-shadow:0 18px 56px #0006;overscroll-behavior:contain}
+#quick-jump.open #jump-menu{display:block}
+.jump-chapter{padding:14px 10px 8px;color:#8b9aae;font-size:10px;letter-spacing:.16em;text-transform:uppercase;border-top:1px solid #ffffff12;margin-top:4px}
+.jump-chapter:first-child{margin-top:0;border-top:0}
+#jump-menu button{width:100%;min-height:36px;padding:8px 10px;display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:center;border:0;background:transparent;color:#ffffffb8;text-align:left;cursor:pointer;font:400 13px/1.4 'PingFang SC','Microsoft YaHei',sans-serif}
+#jump-menu button:hover{background:#ffffff14;color:#fff}
+#jump-menu button.active{background:#001e50d1;color:#fff}
+.jump-num{font:12px/1 ui-monospace,'SF Mono',monospace;letter-spacing:.08em;color:#ffffff94}
+#jump-menu button.active .jump-num{color:#fff}
+.tools{position:absolute;right:16px;display:flex;gap:8px;align-items:center}
+.tool{padding:0 10px;font-size:11px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.tool[aria-pressed=true]{background:#001e50;border-color:#577398}
+#timer{min-width:54px;font-family:ui-monospace,'SF Mono',monospace}
+#notes-panel{position:fixed;right:16px;bottom:66px;width:min(440px,calc(100vw - 32px));max-height:72vh;overflow:auto;padding:24px;background:#fffef9;color:#1c263b;border:1px solid #ccd2da;box-shadow:0 15px 70px #0005;z-index:30;font-size:14px;line-height:1.7}
+#notes-panel[hidden]{display:none}
+#notes-panel h2{font-size:20px;line-height:1.4;margin:0 0 16px}
+#notes-panel p{margin:0 0 12px}
+#notes-panel .timing{color:#001e50;font-size:12px}
+#notes-panel .note-source{padding-top:12px;border-top:1px solid #ccd2da;color:#6b7685;font-size:11px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+@media(max-width:760px){.tools{right:8px;gap:4px}.tool{padding:0 7px}#timer,#open-slide{display:none}}
+@media(max-width:400px){#controls{justify-content:flex-start;gap:12px;padding:0 12px}#jump-menu{left:18px;transform:none}}
+@media(prefers-reduced-motion:reduce){#rail{transition:none}}

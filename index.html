@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TOPX × 大众中国｜官网与小程序升级提案</title><link rel="icon" href="assets/vwlogo-blue.png"><link rel="stylesheet" href="styles/player.css"></head><body>
+<!-- Fixed 1280 x 720 stage. Only its uniform scale changes with the window. -->
+<main id="viewport" aria-label="大众中国官网与小程序提案"><section id="stage" aria-label="16:9 演示画布"><div id="rail"></div></section></main>
+<nav id="controls" aria-label="演示导航">
+<button type="button" id="prev" class="nav-arrow" title="上一页" aria-label="上一页">←</button>
+<div id="quick-jump"><button type="button" id="jump-toggle" aria-expanded="false" aria-controls="jump-menu" aria-label="页码与快捷目录">01 / 79</button><div id="jump-menu" role="menu" aria-label="快捷目录"></div></div>
+<button type="button" id="next" class="nav-arrow" title="下一页" aria-label="下一页">→</button>
+<div class="tools"><a id="open-slide" class="tool" href="slides/slide-01.html" target="_blank" rel="noopener" title="打开当前页对应的独立 HTML 文件">单页 ↗</a><button id="notes-toggle" class="tool" aria-label="讲者提示" aria-pressed="false" title="讲者提示 N">N</button><button id="fullscreen" class="tool" aria-label="全屏" title="全屏 F">⛶</button><button id="timer" class="tool" aria-label="开始计时" title="计时 T / 重置 Shift+T">00:00</button></div>
+</nav>
+<aside id="notes-panel" hidden aria-label="本页讲者提示"></aside><div id="status" class="sr-only" aria-live="polite"></div>
+<script src="scripts/deck-data.js"></script><script src="scripts/player.js"></script>
+</body></html>

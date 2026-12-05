@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>30 · About TOPX</title>
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;}
+.slides-wrapper{position:absolute;left:0;top:0;width:1280px;height:720px;}
+.shot{width:1280px;height:720px;object-fit:contain;display:block;background:#000;}
+</style>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+  <img class="shot" src="../assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.008.png" alt="提案展示 08">
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+</script>
+
+<!-- Original source page 30; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-30",
+  "title": "提案展示 08",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 24,
+  "total": 79,
+  "sourcePage": 30,
+  "source": "VW-Brand/ppt/index.html 第30页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第30页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

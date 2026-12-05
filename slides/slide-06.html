@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>12 · About TOPX</title>
+<link href="../assets/topx-import/vendor/topx-fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/topx-import/about-topx.css">
+<script src="../assets/topx-import/vendor/gsap-3.12.5.min.js"></script>
+<style>/* Instant page appearance: no fade or entry translation. */
+.slide{transition:none!important}
+</style>
+</head>
+<body>
+<div class="slides-wrapper">
+<section class="slide light au-bg active">
+    <div class="pad">
+      <div class="chead rv">
+        <div class="lt"><div class="eyebrow">01 / METHOD · 方法论体系</div><h2>独家方法论 · 三大主干全面 AI 升级</h2></div>
+        <div class="pg">01 — HOW WE WORK</div>
+      </div>
+      <div class="cbody"><div class="method">
+        <div class="mcard rv">
+          <div class="mno">01</div>
+          <span class="mchip">DIAGNOSTIC · AI ENHANCED</span>
+          <h4>AI + 五维体验诊断</h4>
+          <div class="msub">从用户反馈到问题优先级，全程 AI 加速</div>
+          <img class="mimg" src="../assets/topx-import/images/topx-about/assets/topx/wuwei.png" alt="五维体验诊断">
+
+          <ul class="mpillars">
+            <li>易用性 · 好不好用</li>
+            <li>吸引力 · 好不好看</li>
+            <li>互动性 · 用户互动深度</li>
+            <li>影响力 · 商业价值转化</li>
+            <li>情感化 · 情绪价值提升</li>
+          </ul>
+          <div class="aibox"><div class="al">🤖 AI 升级点</div><div class="at">LLM 语义分析 + 多模态理解，对评论 / 访谈录音<b>自动聚类与情感标注</b>，产出优先级热力图。</div></div>
+        </div>
+        <div class="mcard rv">
+          <div class="mno">02</div>
+          <span class="mchip">EXPERIENCE · AI ENHANCED</span>
+          <h4>AI + 五层体验构建</h4>
+          <div class="msub">从用户需求到极致体验，AI 嵌入每一层</div>
+          <img class="mimg" src="../assets/topx-import/images/topx-about/assets/topx/wuceng.png" alt="五层体验构建">
+
+          <ul class="mpillars">
+            <li>战略层 · 用户需求 + 产品目标</li>
+            <li>内容层 · 内容需求 + 功能特色</li>
+            <li>结构层 · 信息架构 + 交互框架</li>
+            <li>体验层 · 交互 / 视觉 / 情感化</li>
+            <li>品质层 · 可用性测试 + 体验验证</li>
+          </ul>
+          <div class="aibox"><div class="al">🤖 AI 升级点</div><div class="at">Cursor / Claude / Midjourney / Figma AI，将<b>竞品拆解、UI 探索、标注输出</b>转为 AI 辅助。</div></div>
+        </div>
+        <div class="mcard rv">
+          <div class="mno">03</div>
+          <span class="mchip">GROWTH · AI ENHANCED</span>
+          <h4>AI + 五步增长模型</h4>
+          <div class="msub">AARRR 增长闭环，AI 加速每一个关键节点</div>
+          <img class="mimg" src="../assets/topx-import/images/topx-about/assets/topx/wubu.png" alt="五步增长模型">
+
+          <ul class="mpillars">
+            <li>Acquisition · 用户获取 / 精准拉新</li>
+            <li>Activation · 用户激活 / 价值感知</li>
+            <li>Retention · 用户留存 / 习惯养成</li>
+            <li>Revenue · 商业变现 / 付费转化</li>
+            <li>Referral · 用户传播 / 裂变增长</li>
+          </ul>
+          <div class="aibox"><div class="al">🤖 AI 升级点</div><div class="at">AI 辅助数据分析 + 内容生成，加速<b>用户分群洞察</b>，生成多版本增长方案与素材。</div></div>
+        </div>
+      </div></div>
+    </div>
+    <div class="cfoot"><span>APP Design Agency Exchange</span></div>
+  </section>
+</div>
+<script>
+const SLIDE_W=1280,SLIDE_H=720,wrap=document.querySelector('.slides-wrapper');
+function scaleToViewport(){const s=Math.min(innerWidth/SLIDE_W,innerHeight/SLIDE_H);wrap.style.transform='scale('+s+')';wrap.style.transformOrigin='0 0';wrap.style.left=(innerWidth-SLIDE_W*s)/2+'px';wrap.style.top=(innerHeight-SLIDE_H*s)/2+'px';}
+addEventListener('resize',scaleToViewport);scaleToViewport();
+window.addEventListener('load',function(){
+  var sl=document.querySelector('.slide.active');
+  if(window.gsap&&sl){
+    
+    sl.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,o={v:0};gsap.fromTo(o,{v:0},{v:end,duration:1.1,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v);}});});
+    var sc=sl.querySelectorAll('[data-scan],[data-scan2]');
+    if(sc.length)gsap.to(sc,{top:720,duration:4.5,repeat:-1,ease:'none'});
+  }
+});
+</script>
+
+<!-- Original source page 12; local media paths and presentation navigation bridge only. -->
+<script type="application/json" id="slide-meta">{
+  "id": "topx-source-12",
+  "title": "独家方法论 · 三大主干全面 AI 升级",
+  "chapter": "01 / 关于我们",
+  "time": 0,
+  "number": 6,
+  "total": 79,
+  "sourcePage": 12,
+  "source": "VW-Brand/ppt/index.html 第12页",
+  "notes": [
+    "完整复用 VW-Brand 原稿第12页，保留原版内容、样式、图片、视频与动效。",
+    "本页尚未分配讲述时长，完整收录后按排练安排。"
+  ]
+}</script><script src="../scripts/imported-slide.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+/* === PRISMA EDITORIAL: ONE CANVAS, ONE BACKGROUND === */
+/* Fixed 1280 × 720 coordinates. This file changes the visual treatment,
+   while each independent HTML file remains the source of its content. */
+.slide:not(.prisma),.slide.dark:not(.prisma){background:#fafaf8;color:var(--ink)}
+.slide:not(.prisma) .reveal{opacity:1;transform:none;transition:none!important;animation:none!important}
+.slide:not(.prisma) .eyebrow,.slide:not(.prisma) .page-head .sub,.slide:not(.prisma) .body{color:var(--muted)}
+.slide:not(.prisma) .source{color:#7c8797;border-color:#001e501c}
+.slide:not(.prisma) .folio{color:var(--muted)}
+/* === FULL-WIDTH CONTENTS: ALIGNMENT AND SPACE, WITHOUT COLOUR PANELS === */
+#agenda .main{display:flex;flex-direction:column;justify-content:center}
+.editorial-agenda{width:100%;display:flex;flex-direction:column;gap:10px}
+.editorial-agenda .agenda-row{grid-template-columns:72px 192px 1fr 64px;gap:24px;padding:12px 0;border:0;min-height:64px;align-items:center}
+.editorial-agenda .agenda-row .num{font-size:38px;color:#8a9bb0}
+.editorial-agenda .agenda-row h3{font-size:25px;color:var(--ink);font-weight:400}
+.editorial-agenda .agenda-row p{font-size:17px;color:var(--muted);margin:0}
+.editorial-agenda .agenda-row .time{font-size:13px;text-align:right}
+.agenda-timing{position:absolute;right:64px;top:60px;color:#7b8797;font-size:11px;letter-spacing:.12em}
+/* === REMOVE THE PREVIOUS LIGHT / DARK HALVES === */
+.about-blue{display:none}
+.about-left{color:var(--ink)}
+.about-left h2{color:var(--navy)}
+.about-left p{color:var(--muted)}
+.about-left .eyebrow{color:var(--muted)}
+.keyword-half,.keyword-half:last-of-type{background:transparent;color:var(--ink)}
+.keyword-half h2{color:var(--navy)}
+.keyword-half p,.keyword-half:last-of-type p{color:var(--muted)}
+.keyword-half .en{color:#8391a2}
+.benchmark-side{background:transparent;color:var(--ink)}
+.benchmark-side h2{font-size:57px}
+.benchmark-row+.benchmark-row{border:0;padding-top:8px}
+.thesis h2{color:var(--navy)}
+.thesis .side-words{color:#8c9bae}
+.product-label{background:transparent;color:var(--ink)}
+.product-label h2{color:var(--navy)}
+.product-label p,.product-label .eyebrow{color:var(--muted)}
+.browser{box-shadow:0 16px 50px #001e5009;border-color:#dce1e7}
+.detail-text{background:transparent;color:var(--ink);padding-left:44px;padding-right:0}
+.detail-text h3{color:var(--navy)}
+.detail-text p{color:var(--muted)}
+.detail-text .tabs button{color:#7e8c9e}
+.detail-text .tabs button.active{color:var(--navy);border-color:var(--navy)}
+.phone-section{background:transparent}
+.arch-system>p{color:var(--muted)}
+.arch-layer{border-color:#ccd2da}
+.arch-layer strong{color:#64758c}
+.code-sample{background:transparent;color:var(--navy);padding:24px 0 24px 32px}
+.milestone,.milestone.right{background:transparent;color:var(--ink)}
+.milestone,.milestone.right{justify-content:flex-start;padding-top:200px}
+.milestone .eyebrow{position:absolute;top:54px;left:64px}
+.milestone h2{color:var(--navy)}
+.milestone.right .year,.milestone p,.milestone.right p{color:var(--muted)}
+.release-note{background:transparent;padding-left:0}
+/* Portfolio captions stay with the image, without a coloured presentation band. */
+.case-board figure{display:flex;flex-direction:column;gap:12px;background:transparent}
+.case-board figure img{height:calc(100% - 34px);min-height:0;flex:1;max-height:326px}
+.case-board figcaption{position:static;background:transparent;color:var(--ink);padding:0;font-size:13px;line-height:1.6;flex:none}
+/* === COVER AND CLOSING: FULL-BLEED BLUE ATMOSPHERE === */
+.slide.prisma{color:#fff;background:radial-gradient(ellipse at 83% 18%,#224c7e 0,transparent 48%),linear-gradient(125deg,#07132c 2%,#122b53 51%,#001a43 100%);isolation:isolate}
+.prisma-glow{position:absolute;pointer-events:none;border-radius:50%;filter:blur(75px);z-index:0;will-change:transform;animation-play-state:paused}
+.prisma-glow.one{width:900px;height:700px;left:-280px;top:30px;background:radial-gradient(ellipse,#2761948a,transparent 66%);animation:prisma-drift-one 20s ease-in-out infinite alternate paused}
+.prisma-glow.two{width:920px;height:700px;right:-220px;top:-310px;background:radial-gradient(ellipse,#526db478,transparent 68%);animation:prisma-drift-two 25s ease-in-out infinite alternate paused}
+.prisma.visible .prisma-glow,.prisma.visible .prisma-product-inner{animation-play-state:running}
+.prisma .brand{right:0;top:50px;color:#fff}
+.prisma .brand img{width:50px;height:50px}
+.prisma .brand i{opacity:.45}
+.prisma-copy{position:absolute;left:80px;top:205px;width:640px;z-index:3}
+.prisma-copy .eyebrow{color:#bac9df;font-size:12px;letter-spacing:.17em;margin-bottom:25px}
+.prisma-copy h1{font-size:86px;line-height:1.12;font-weight:200;letter-spacing:-.045em}
+.prisma-copy h1 strong{font-weight:700}
+.prisma-copy .prisma-sub{font-size:21px;line-height:1.65;color:#d1dceb;margin-top:28px;max-width:570px}
+.prisma-copy>*{opacity:0}
+.prisma.visible .prisma-copy>*{animation:prisma-arrive .85s cubic-bezier(.16,1,.3,1) both}
+.prisma.visible .prisma-copy>:nth-child(2){animation-delay:.12s}
+.prisma.visible .prisma-copy>:nth-child(3){animation-delay:.23s}
+.prisma-product{position:absolute;left:770px;top:184px;width:570px;transform:rotate(-7deg);z-index:2}
+.prisma-product-inner{border-radius:12px;overflow:hidden;background:#f7f6f2;box-shadow:0 40px 100px #0004;color:#1c263b;animation:prisma-float 8s ease-in-out infinite alternate paused}
+.prisma-product-bar{height:34px;display:flex;align-items:center;justify-content:center;font-size:12px;background:#fff;color:#1c263b}
+.prisma-product img{width:100%;height:252px;max-height:252px;object-fit:cover}
+.prisma-product-caption{font-size:26px;line-height:1.4;font-weight:700;padding:21px 28px 25px}
+.prisma-footer{position:absolute;left:80px;right:80px;bottom:48px;z-index:4;display:flex;align-items:flex-end;justify-content:space-between}
+.prisma-footer img{width:106px;max-height:40px;object-fit:contain}
+.prisma-footer p{font-size:11px;letter-spacing:.08em;color:#bdcce0;text-align:right;line-height:1.6}
+.prisma .folio{right:80px;bottom:20px;color:#7e98bd}
+/* Closing is a single message over the same atmospheric background. */
+.prisma-closing .prisma-copy{left:96px;top:250px;width:1088px}
+.prisma-closing .prisma-copy h2{font-size:96px;font-weight:200;line-height:1.22;letter-spacing:-.045em;color:#fff}
+.prisma-closing .prisma-copy h2 strong{font-weight:700}
+.prisma-closing .prisma-copy .prisma-sub{font-size:26px;color:#cbd7e9;letter-spacing:-.02em;margin-top:24px}
+.prisma-closing .prisma-copy .eyebrow{margin-bottom:24px}
+.prisma-closing .prisma-glow.one{left:370px;top:100px;width:1100px;height:900px}
+.prisma-closing .prisma-glow.two{right:250px;top:-350px}
+.prisma-echo{position:absolute;left:575px;top:180px;width:800px;font-size:160px;line-height:1.25;font-weight:200;letter-spacing:-.05em;color:#ffffff05;transform:rotate(-8deg);pointer-events:none;z-index:1}
+@keyframes prisma-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes prisma-drift-one{from{transform:translate3d(-35px,0,0) scale(.98)}to{transform:translate3d(95px,-40px,0) scale(1.08)}}
+@keyframes prisma-drift-two{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-110px,65px,0) scale(1.12)}}
+@keyframes prisma-float{from{transform:translate3d(0,5px,0)}to{transform:translate3d(0,-9px,0)}}
+@media(prefers-reduced-motion:reduce){.prisma-glow,.prisma-product-inner,.prisma.visible .prisma-copy>*{animation:none!important;will-change:auto}.prisma-copy>*{opacity:1;transform:none}}

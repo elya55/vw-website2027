@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>65 · 竞品亮点：showcase3 - 微交互传递愉悦</title><link rel="icon" href="../assets/vw-logo.png"><link rel="stylesheet" href="../styles/orbital.css"><style>
+html,body,#slide-canvas,#showcase-microinteraction{background:#1e1e1e}
+#showcase-microinteraction .page-head h1{font-size:32px;line-height:1.25}
+.microinteraction-example{position:absolute;top:183px;width:580px;margin:0}
+.microinteraction-example.example-1{left:40px}.microinteraction-example.example-2{left:660px}
+.microinteraction-example figcaption{font-size:11px;line-height:18px;text-align:center;color:#9b9b9b;margin-bottom:12px;letter-spacing:.03em}
+.microinteraction-media{width:100%;line-height:0;border-radius:10px;background:#101010}
+.microinteraction-media video{display:block;width:100%;height:auto;max-width:none;max-height:none;object-fit:contain;border-radius:10px}
+.microinteraction-caption{position:absolute;left:40px;right:40px;top:575px;margin:0;font-size:10px;line-height:16px;color:#898989;text-align:center;font-weight:400}
+#showcase-microinteraction .foot{color:#8c8c8c}
+</style></head><body><div id="slide-canvas"><section class="slide active" id="showcase-microinteraction" aria-label="第65页 竞品亮点：showcase3 - 微交互传递愉悦"><img class="brand-topx" src="../assets/topx-logo-white.png" alt="TOPX"><header class="page-head"><h1>竞品亮点：showcase3 - 微交互传递愉悦</h1></header><figure class="microinteraction-example example-1"><figcaption>eg.Apple官网</figcaption><div class="microinteraction-media"><video src="../assets/showcase-microinteraction/microinteraction-1.mp4" poster="../assets/showcase-microinteraction/microinteraction-1-poster.jpg" width="628" height="356" muted loop playsinline controls preload="metadata" aria-label="Apple官网微交互传递愉悦视频"></video></div></figure><figure class="microinteraction-example example-2"><figcaption>eg.Apple官网</figcaption><div class="microinteraction-media"><video src="../assets/showcase-microinteraction/microinteraction-2.mp4" poster="../assets/showcase-microinteraction/microinteraction-2-poster.jpg" width="628" height="356" muted loop playsinline controls preload="metadata" aria-label="Apple官网微交互传递愉悦视频"></video></div></figure><p class="microinteraction-caption">用细腻的动效与色彩变化，为浏览增添愉悦与惊喜。</p><footer class="foot"><span>TOPX × VOLKSWAGEN CHINA</span><span>65 / 79</span></footer></section></div><script type="application/json" id="slide-meta">{
+  "id": "showcase-microinteraction",
+  "title": "竞品亮点：showcase3 - 微交互传递愉悦",
+  "chapter": "02 / 解构",
+  "time": 35,
+  "notes": [
+    "两个视频均为用户提供的Apple官网录屏，左侧为微交互传递愉悦1.mov，右侧为微交互传递愉悦2.mov，按附件顺序展示。",
+    "左侧展示礼物主题模块中的图案与产品细节动效，右侧展示礼物主题Apple标志及背景的色彩变化。通过细腻的视觉变化呈现浏览中的愉悦感，不对业务效果作定量判断。",
+    "二级文案：用细腻的动效与色彩变化，为浏览增添愉悦与惊喜。沿用前页的10px字号、弱化颜色与居中位置。",
+    "原始MOV完整保留。演示MP4仅去除源文件右侧12像素黑色留边，以628×356有效比例展示，圆角；进入该页静音循环播放，离页自动暂停。"
+  ],
+  "source": "用户提供：微交互传递愉悦1.mov、微交互传递愉悦2.mov；均为Apple官网设计录屏。",
+  "number": 65,
+  "total": 79
+}</script><script src="../scripts/slide.js"></script><script>
+(() => {
+ const videos=[...document.querySelectorAll('.microinteraction-media video')];let active=parent===window;
+ const sync=()=>videos.forEach(v=>{v.muted=true;if(active&&!document.hidden)v.play().catch(()=>{});else v.pause()});
+ videos.forEach(v=>v.addEventListener('loadedmetadata',sync,{once:true}));
+ addEventListener('message',e=>{if(e.source===parent&&e.data?.type==='deck-active'){active=!!e.data.active;sync()}});
+ addEventListener('visibilitychange',sync);addEventListener('pagehide',()=>videos.forEach(v=>v.pause()));
+ document.addEventListener('keydown',e=>{if(e.target.closest('video'))e.stopImmediatePropagation()},true);
+ sync();
+})();
+</script></body></html>
