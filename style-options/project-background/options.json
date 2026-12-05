@@ -1,0 +1,62 @@
+{
+  "targetId": "keywords",
+  "currentPage": 56,
+  "requestedPage": 54,
+  "mainDeckUnchanged": false,
+  "title": "项目背景：品牌与体验的双重升级",
+  "dimensions": [
+    "视觉表现",
+    "交互体验",
+    "内容呈现",
+    "技术架构",
+    "内容管理效率",
+    "数据监测能力"
+  ],
+  "options": [
+    {
+      "key": "A",
+      "name": "双环汇流",
+      "file": "option-a.html",
+      "reference": 1,
+      "description": "双环关系突出品牌与体验的共同驱动，下方展开六个升级维度。"
+    },
+    {
+      "key": "B",
+      "name": "同心引力",
+      "file": "option-b.html",
+      "reference": 2,
+      "description": "立体同心轨道将六个维度纳入同一个数字体验场域。"
+    },
+    {
+      "key": "C",
+      "name": "战略屋",
+      "file": "option-c.html",
+      "reference": 3,
+      "description": "用战略屋串起升级目标、六个维度与具体优化重点。"
+    },
+    {
+      "key": "D",
+      "name": "双向轨道",
+      "file": "option-d.html",
+      "reference": 4,
+      "description": "两侧轨道向中央汇聚，六个维度围绕核心触点展开。"
+    },
+    {
+      "key": "E",
+      "name": "分层建构",
+      "file": "option-e.html",
+      "reference": 5,
+      "description": "以空间层叠区分用户可见的体验与持续运营的支撑能力。"
+    },
+    {
+      "key": "F",
+      "name": "品牌双轨",
+      "file": "option-f.html",
+      "reference": 6,
+      "description": "延续当前双椭圆表达，下方补充完整的系统升级维度。"
+    }
+  ],
+  "selected": "D",
+  "appliedPage": 56,
+  "refinement": "大众深蓝、浅蓝白高光、轨道前后遮挡与渐变光带"
+}

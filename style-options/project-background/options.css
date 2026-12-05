@@ -1,0 +1,12 @@
+/* === SIX FIXED 16:9 STRATEGY OPTIONS; NO MOTION === */
+#slide-canvas{width:1280px;height:720px;position:absolute;transform-origin:0 0;overflow:hidden}
+.bg-study .body{top:148px;bottom:64px;max-height:508px}
+.bg-visual{display:block;width:1200px;height:500px;overflow:visible}
+.bg-study .ambient{opacity:.075}
+.bg-study .study-grid{position:absolute;inset:0;background-image:linear-gradient(#91addb05 1px,transparent 1px),linear-gradient(90deg,#91addb05 1px,transparent 1px);background-size:40px 40px;z-index:-1;pointer-events:none}
+.bg-study .page-head h1{font-size:32px;line-height:1.25}
+.bg-study .page-head .sub{font-size:14px;color:#9cacc1;margin-top:10px}
+.bg-study .brand-topx{width:72px;height:22px;max-height:22px}
+.bg-study .foot{bottom:18px;color:#7d92ad;font-size:10px}
+.bg-study svg text{font-family:VW,'PingFang SC','Microsoft YaHei',sans-serif}
+.paper .slide{background:#f4f6f5;color:#001e50}.paper .ambient,.paper .study-grid{display:none}.paper .page-head h1{color:#001e50}.paper .page-head .sub{color:#6a7d8e}.paper .foot{color:#738697}.paper marker path{stroke:#315c8b}
