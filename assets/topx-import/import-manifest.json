@@ -1,0 +1,1607 @@
+{
+  "source": "/Users/ccelya/百度云同步盘/For Work/ForTOPX/For 大众中国/For 大众中国·设计规范/提案/AI/VW-Brand/ppt/index.html",
+  "sourceRange": [
+    10,
+    60
+  ],
+  "importedCount": 51,
+  "totalPages": 79,
+  "removedOriginalPages": [
+    4,
+    5
+  ],
+  "pageMap": [
+    {
+      "sourcePage": 10,
+      "page": 4,
+      "file": "slides/slide-04.html",
+      "title": "设计创造价值 · TOPX 介绍",
+      "sourceHtmlSha256": "46f8a5c14c92285de946a9794c9e4852359a5d5abbebf82c11f8d763394c9e15"
+    },
+    {
+      "sourcePage": 11,
+      "page": 5,
+      "file": "slides/slide-05.html",
+      "title": "TOP 10+ 全链路体验专家团队",
+      "sourceHtmlSha256": "d7226e8460080d91447027e624b46428a1d350fb04880312a7f3cf905edd6cca"
+    },
+    {
+      "sourcePage": 12,
+      "page": 6,
+      "file": "slides/slide-06.html",
+      "title": "独家方法论 · 三大主干全面 AI 升级",
+      "sourceHtmlSha256": "6783e6e834cfbdfd85f70b79e1ae6e6387a2e28c06a3f20764831406e1ba49a8"
+    },
+    {
+      "sourcePage": 13,
+      "page": 7,
+      "file": "slides/slide-07.html",
+      "title": "六大服务品牌 · 全程 AI 增强",
+      "sourceHtmlSha256": "e86ad6f5a6e79b1d6b1d3737bb12db9fbaedf6a5f97047a73db92e7a853f52da"
+    },
+    {
+      "sourcePage": 14,
+      "page": 8,
+      "file": "slides/slide-08.html",
+      "title": "案例 · 交互 & 视觉设计",
+      "sourceHtmlSha256": "12cc06a302b20d66e37a8573d56076c6c17fe563abc5b57d99c5418d8fdbfcfa"
+    },
+    {
+      "sourcePage": 15,
+      "page": 9,
+      "file": "slides/slide-09.html",
+      "title": "案例 · 服务设计 & Agent",
+      "sourceHtmlSha256": "781f7e3d809704f8fe18b812800f93b1b4eec857ad80bc561ebb6d6929a23c00"
+    },
+    {
+      "sourcePage": 16,
+      "page": 10,
+      "file": "slides/slide-10.html",
+      "title": "案例 · 品牌 & 商业设计",
+      "sourceHtmlSha256": "f1d4c97e93e82c2116ab1c67de91aca2ba8ff7256d4b614ea6d7464b7fd89dd4"
+    },
+    {
+      "sourcePage": 17,
+      "page": 11,
+      "file": "slides/slide-11.html",
+      "title": "案例 · 用户增长 & AI-Ops",
+      "sourceHtmlSha256": "678f7dcb97961ec51b00ad3697c418eced3dfd8b40245d9afa6a1885941cddc1"
+    },
+    {
+      "sourcePage": 18,
+      "page": 12,
+      "file": "slides/slide-12.html",
+      "title": "案例 · 培训 & AI 分享",
+      "sourceHtmlSha256": "6f645895a3e1d3b8669f5c21d3949f0c2c6401116c51eff24e70b8b70fc2284f"
+    },
+    {
+      "sourcePage": 19,
+      "page": 13,
+      "file": "slides/slide-13.html",
+      "title": "案例 · 创意 & AIGC",
+      "sourceHtmlSha256": "ead212a578ddd2a3a3877425ced172359e265f05f663db1f6d64fbfaeb6831fe"
+    },
+    {
+      "sourcePage": 20,
+      "page": 14,
+      "file": "slides/slide-14.html",
+      "title": "TOPX 办公室",
+      "sourceHtmlSha256": "c06a7254a6d260127073102c2e9d6672221024527321cce44b9ea90bdb5a0247"
+    },
+    {
+      "sourcePage": 21,
+      "page": 15,
+      "file": "slides/slide-15.html",
+      "title": "TOPN+ 国际荣誉",
+      "sourceHtmlSha256": "ea931378828dd2fc6c8c945285ee58489f8d4832b4aaf68faebb6477de0e89a5"
+    },
+    {
+      "sourcePage": 22,
+      "page": 16,
+      "file": "slides/slide-16.html",
+      "title": "TOP 50+ 合作伙伴",
+      "sourceHtmlSha256": "ff43607957fe4e44d6dea05695baeb4811f7e58824a6dbf3bd3c337e13efa0e9"
+    },
+    {
+      "sourcePage": 23,
+      "page": 17,
+      "file": "slides/slide-17.html",
+      "title": "提案展示 01",
+      "sourceHtmlSha256": "2cce953e6e05ffc9d1a3cc321786138d7e2d81e0d0f20460e078561fbef24bb2"
+    },
+    {
+      "sourcePage": 24,
+      "page": 18,
+      "file": "slides/slide-18.html",
+      "title": "提案展示 02",
+      "sourceHtmlSha256": "5d41f93de7b0f9825261793099cb7fa024a3a625196a402e96247167680139d5"
+    },
+    {
+      "sourcePage": 25,
+      "page": 19,
+      "file": "slides/slide-19.html",
+      "title": "提案展示 03",
+      "sourceHtmlSha256": "54c765fa58e0bd394b16df1870fc6141145efa9fa8402a97286ca784774a2641"
+    },
+    {
+      "sourcePage": 26,
+      "page": 20,
+      "file": "slides/slide-20.html",
+      "title": "提案展示 04",
+      "sourceHtmlSha256": "daf5161c2cb4b2babc8c29740b3057a43a99af7d09c652f01965742f24124282"
+    },
+    {
+      "sourcePage": 27,
+      "page": 21,
+      "file": "slides/slide-21.html",
+      "title": "提案展示 05",
+      "sourceHtmlSha256": "b9e9ddfb7fb466edde46a6d30d50de39250d873066a613767548303e882cffb0"
+    },
+    {
+      "sourcePage": 28,
+      "page": 22,
+      "file": "slides/slide-22.html",
+      "title": "提案展示 06",
+      "sourceHtmlSha256": "b3494c84a6e80581b88b4d1bf0bfdde735112693b115e49d262731553a47f586"
+    },
+    {
+      "sourcePage": 29,
+      "page": 23,
+      "file": "slides/slide-23.html",
+      "title": "提案展示 07",
+      "sourceHtmlSha256": "fc33f47499332f234da8f58212d66a50a78e663be0524903a7870d685f4c9d93"
+    },
+    {
+      "sourcePage": 30,
+      "page": 24,
+      "file": "slides/slide-24.html",
+      "title": "提案展示 08",
+      "sourceHtmlSha256": "bf2b0d1daec991f0faa2be50b55090ecdb2dc5bc1841e625b1ac83d1dd594dff"
+    },
+    {
+      "sourcePage": 31,
+      "page": 25,
+      "file": "slides/slide-25.html",
+      "title": "提案展示 09",
+      "sourceHtmlSha256": "487f782424fe3994c417ad9cd06f4448abe509afc51292bf1138ad1259d9396d"
+    },
+    {
+      "sourcePage": 32,
+      "page": 26,
+      "file": "slides/slide-26.html",
+      "title": "提案展示 10",
+      "sourceHtmlSha256": "5c874a3e2d21fdbed340406f84fe0171a487059b0dffc290173f4d680c143ac0"
+    },
+    {
+      "sourcePage": 33,
+      "page": 27,
+      "file": "slides/slide-27.html",
+      "title": "提案展示 11",
+      "sourceHtmlSha256": "5c053f41144b4a3c4be25aafa6a5702e33a0f286b6444f58338369ded187ebcb"
+    },
+    {
+      "sourcePage": 34,
+      "page": 28,
+      "file": "slides/slide-28.html",
+      "title": "提案展示 12",
+      "sourceHtmlSha256": "c5ca6cd77cd35a26086c001fb728f66ba6695f1bde54bf733ecd157581359d18"
+    },
+    {
+      "sourcePage": 35,
+      "page": 29,
+      "file": "slides/slide-29.html",
+      "title": "提案展示 13",
+      "sourceHtmlSha256": "2ceaf814b8188fa7aa4cca3d8c75bb68bf095554a3a25a91fe9e219a3861e906"
+    },
+    {
+      "sourcePage": 36,
+      "page": 30,
+      "file": "slides/slide-30.html",
+      "title": "提案展示 14",
+      "sourceHtmlSha256": "4721eda516f35e8a171dedcda5c781134aa10a8ad8c31c47caf25df294a04b0b"
+    },
+    {
+      "sourcePage": 37,
+      "page": 31,
+      "file": "slides/slide-31.html",
+      "title": "提案展示 15",
+      "sourceHtmlSha256": "f89dfbb4067a7e35a50a83ca9981c1af01c5511b390ec4deec47bdd594908ce6"
+    },
+    {
+      "sourcePage": 38,
+      "page": 32,
+      "file": "slides/slide-32.html",
+      "title": "提案展示 16",
+      "sourceHtmlSha256": "c440b5b70e721f957eb83c5aa60df7e77c038e9a9c15a1ff30fe716100002e3f"
+    },
+    {
+      "sourcePage": 39,
+      "page": 33,
+      "file": "slides/slide-33.html",
+      "title": "提案展示 17",
+      "sourceHtmlSha256": "5406f8e24eabc8c9a94c681f0c2d02445cdabc3547d882c5fce4d971c4ff3ea1"
+    },
+    {
+      "sourcePage": 40,
+      "page": 34,
+      "file": "slides/slide-34.html",
+      "title": "提案展示 18",
+      "sourceHtmlSha256": "3bdb9eb8e620f9936915de3c6fe7eefd239b41677e41526058f12524da1844e4"
+    },
+    {
+      "sourcePage": 41,
+      "page": 35,
+      "file": "slides/slide-35.html",
+      "title": "提案展示 19",
+      "sourceHtmlSha256": "1ecb88a5832107ae2a81ce673a821e72ce49de8bf2c2f34b110deded35126426"
+    },
+    {
+      "sourcePage": 42,
+      "page": 36,
+      "file": "slides/slide-36.html",
+      "title": "提案展示 20",
+      "sourceHtmlSha256": "cb79a7d8f486faa9a6c9b7cbc9611b288d17422dbd77db962cdbe3bd196b7d1f"
+    },
+    {
+      "sourcePage": 43,
+      "page": 37,
+      "file": "slides/slide-37.html",
+      "title": "提案展示 21",
+      "sourceHtmlSha256": "95d683ef54e4dc8d6a39d9a4c53d82e78d66c6700bd8dbc707e9e963e89f6cfc"
+    },
+    {
+      "sourcePage": 44,
+      "page": 38,
+      "file": "slides/slide-38.html",
+      "title": "提案展示 22",
+      "sourceHtmlSha256": "c575e90750cc9f2e3a3e79cdd3e3a6db50458d20e667e7dc814424cb0bf179d6"
+    },
+    {
+      "sourcePage": 45,
+      "page": 39,
+      "file": "slides/slide-39.html",
+      "title": "提案展示 23",
+      "sourceHtmlSha256": "029b88c5a08b542f154e00ed1e5fffc00fbd6a4b5032e05e0f10b9a4b149223f"
+    },
+    {
+      "sourcePage": 46,
+      "page": 40,
+      "file": "slides/slide-40.html",
+      "title": "提案展示 24",
+      "sourceHtmlSha256": "245abbac337bb2d33f17809978d473cf4918450ba70634d4d80f8cab78d9dc8f"
+    },
+    {
+      "sourcePage": 47,
+      "page": 41,
+      "file": "slides/slide-41.html",
+      "title": "提案展示 25",
+      "sourceHtmlSha256": "ddb7b759313ef324b715dc49a69efc560796a46c8f23ce3ec108a0dc8aac805e"
+    },
+    {
+      "sourcePage": 48,
+      "page": 42,
+      "file": "slides/slide-42.html",
+      "title": "HMI · 腾讯车联网",
+      "sourceHtmlSha256": "9b30b3380eac3b32e7e3033ddddfc7128426ce1442fe9a036b6c1706d2ccb2fa"
+    },
+    {
+      "sourcePage": 49,
+      "page": 43,
+      "file": "slides/slide-43.html",
+      "title": "HMI · 林肯 乐在微界",
+      "sourceHtmlSha256": "b2421f7d4ad11858dfa190a290f8137deae5ced790f4a5a1c63676a78fc7a4d7"
+    },
+    {
+      "sourcePage": 50,
+      "page": 44,
+      "file": "slides/slide-44.html",
+      "title": "HMI · XPENG HMI Design",
+      "sourceHtmlSha256": "e9a10ac18a257b797c753ed564f85e76d9353dc3ef33c98d45499848c72be5b4"
+    },
+    {
+      "sourcePage": 51,
+      "page": 45,
+      "file": "slides/slide-45.html",
+      "title": "HMI · smart 3D HMI Design",
+      "sourceHtmlSha256": "02d3b6398fc446730d1beaf3c2a53de439745e3414b7756aff0c856746cd0e15"
+    },
+    {
+      "sourcePage": 52,
+      "page": 46,
+      "file": "slides/slide-46.html",
+      "title": "HMI · 路特斯 3D HMI",
+      "sourceHtmlSha256": "a076c4b117456ca3081c2def6ad3f6dac14395184010df94a16fc9dd449bf3b6"
+    },
+    {
+      "sourcePage": 53,
+      "page": 47,
+      "file": "slides/slide-47.html",
+      "title": "TOPX Design System 1.0",
+      "sourceHtmlSha256": "f143291b53fa932b70c7cf8341e333834ca0787735d5c32fd185ef8557f55ce0"
+    },
+    {
+      "sourcePage": 54,
+      "page": 48,
+      "file": "slides/slide-48.html",
+      "title": "TOPX × Lincoln Design System · Interaction",
+      "sourceHtmlSha256": "f2366a86f197268eb1213b4f040d0bb7269e71bc2869fa1592f28f9def297298"
+    },
+    {
+      "sourcePage": 55,
+      "page": 49,
+      "file": "slides/slide-49.html",
+      "title": "TOPX × Lincoln Design System · Icons & Layout",
+      "sourceHtmlSha256": "22860d420f0134dfd05861f072a8b11f3313c1ffaeb52bab90eb5ff59710a12c"
+    },
+    {
+      "sourcePage": 56,
+      "page": 50,
+      "file": "slides/slide-50.html",
+      "title": "TOPX × ID.UNYX Design System · Dialog",
+      "sourceHtmlSha256": "9f99387930340b6cde172de4c0814ab6ae43b3fce0f3ffb518f8ce40d9f14aa3"
+    },
+    {
+      "sourcePage": 57,
+      "page": 51,
+      "file": "slides/slide-51.html",
+      "title": "TOPX × ID.UNYX Design System · Color & Font",
+      "sourceHtmlSha256": "4af93c8de9f38a752cf3139aebec340c09b421505bdb5a795432ef6f0d1eb229"
+    },
+    {
+      "sourcePage": 58,
+      "page": 52,
+      "file": "slides/slide-52.html",
+      "title": "TOPX × ID.UNYX 可拖拽搭建的设计系统",
+      "sourceHtmlSha256": "c6d4e97a39b75212c3c72b96dd89e6e59395d523e548e59d4abdf99e2531710f"
+    },
+    {
+      "sourcePage": 59,
+      "page": 53,
+      "file": "slides/slide-53.html",
+      "title": "TOPX × ID.UNYX 智能AI生成页面系统",
+      "sourceHtmlSha256": "c241af1e3dc7d9b45b685553f89341e6dc9e267ca325d3f6bc7765ac923b44b8"
+    },
+    {
+      "sourcePage": 60,
+      "page": 54,
+      "file": "slides/slide-54.html",
+      "title": "ID.UNYX AI Demo · 智能生成页面演示",
+      "sourceHtmlSha256": "f343157346ba91066e14dcb4245dd61bdd9f10e27ab655b892d5348e58d82643"
+    }
+  ],
+  "mediaFiles": [
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Art/1.png",
+      "bytes": 644503,
+      "sha256": "8addf6757f7fcd285c7b5db79e7457340772d0b2a5d2524d86bc6ffeb00e2e8a"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Art/2.png",
+      "bytes": 581280,
+      "sha256": "fe4f2308b145510246528dc781a2e3f98f0f953bf05e0691ab27d4f9ee6b19a6"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Art/3.png",
+      "bytes": 433672,
+      "sha256": "9ae070e217de23886801f12eced6a2b00e8b7cb627dcdff076240c3003bf32cb"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Art/4.png",
+      "bytes": 332482,
+      "sha256": "7c8e23f6b918158f63f655a37d0c6aad42bfc17471f0ae1b7f9a313682eeda20"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Art/5.mov",
+      "bytes": 30071513,
+      "sha256": "7aa22fe00defc8e45beb51d535284ce05d3b33057e830222e194ce01d9213df8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Art/6.png",
+      "bytes": 407039,
+      "sha256": "db0003713569f2f48e3d128dfd0ee5e2e7bf0d1812d9eb5fb4dd81d9e8a6ba33"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Award/1-web.png",
+      "bytes": 619522,
+      "sha256": "63748e0fcb5b2a271e8aa510069b0d80d7683be82227ae6146ed9d440cab7b38"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Award/2.png",
+      "bytes": 637001,
+      "sha256": "5dc97d41aef6d14fe40d82002ff73b150f73d2ac1e1c9de624cadfdd7dc9fa11"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Award/3-web.png",
+      "bytes": 1559568,
+      "sha256": "c236bb44f5f52c139abd16eaa0d78e74ba9588e9a324cb90c1039a8e8cd05d49"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/BD/13.png",
+      "bytes": 69811,
+      "sha256": "8aa172f3a3f2ee7cfadd0a4130b368dab035fcb5e8bbf7bca56d00fcd7d57de0"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/BD/14.png",
+      "bytes": 489623,
+      "sha256": "5da362680123310040fbb5d1ac21ddf50422e29917fedc7f9f4fc0ad4c2b789f"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/BD/15.png",
+      "bytes": 194507,
+      "sha256": "ab87d40f91b50620bc9ba20d32f2064c64e6d8d5c4345c0bf0f2925f46b647ba"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/BD/16.png",
+      "bytes": 427146,
+      "sha256": "7061694cecb1478a4fee7d8d4cf389d0a656cb67a8238dd14406f0f905f63932"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/BD/17.png",
+      "bytes": 879932,
+      "sha256": "4688e16ef44fb2db0ec1981eb2c6e181a387bc26115bdf24b1ee234732420122"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/BD/18.png",
+      "bytes": 412128,
+      "sha256": "5748b2bd2deca1cadfdded6da8b85b86eeb9d15e20171feb7f0576ea748e9bea"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/AUDI.png",
+      "bytes": 17134,
+      "sha256": "2c1653d3d2df7f12c58b781190c44fbeebdc1b2b43df32aae18a7fc3d4e23222"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Apple.png",
+      "bytes": 8028,
+      "sha256": "a2d01619f209cdb94aeb0939a51783a66cbef2bf194b9ca321b5d827401535f8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/B612.png",
+      "bytes": 12234,
+      "sha256": "9536cc1bd09c372f9da1b54fad59f7a5a295f6b2147a3e8dc61d3f51252e2121"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Bentley.png",
+      "bytes": 97296,
+      "sha256": "23c2c7dc57ea159a54bb59c42ce9342d1ea03adf8f161d1f84e882fdfac175ec"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Fotile.png",
+      "bytes": 29528,
+      "sha256": "a37ee4c44bbef4d3ecfd2579ab96f95e0e69db5c9e85dd54c29e6938d719fd77"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Freseniuskabi.png",
+      "bytes": 30587,
+      "sha256": "d68e7e5addc73f1ea9df802b904a00dba71dc9f8c99f26ba8a0d73d9d59c8982"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/GWM.png",
+      "bytes": 124088,
+      "sha256": "7609a8b2a89e09439531a79093cc73b2e775f450cfaee4e0169c11f56cac5b6e"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Geely.png",
+      "bytes": 10606,
+      "sha256": "98e90517f95d7c08c3b1f091736f6dffaefb44044d78d0a44a1e5a728ec196c0"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Hagendazz.png",
+      "bytes": 100376,
+      "sha256": "c263ce4da1085ef23becfc4a48f329db2573d7a268f7747e4ce0d69dc85d7656"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Helium10.png",
+      "bytes": 61283,
+      "sha256": "74778e837626f2ec74b32b8df99f59d15d18f9c60ccfae764b70ccfa65a74fd0"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Honda.png",
+      "bytes": 14884,
+      "sha256": "4125bd93cf6fc8b09d0a2588cf1045abcab06a805cedbbbed2a0ace19736ca38"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/LEVC.png",
+      "bytes": 23615,
+      "sha256": "2b15b5bafd7f472adc1b9935023e373245e82bbf3533eeb61bff848fb75c5465"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/LadyM.png",
+      "bytes": 139778,
+      "sha256": "d37a03aa02d727422d6ca00cd6c772b0b559be0a3b5342a947d4b4c67ea00afc"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Lincoln.png",
+      "bytes": 44228,
+      "sha256": "a3e6103f4f1a05c140f851063477b19a4505754eff7c3f5615651921e632b707"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Lotus.png",
+      "bytes": 54017,
+      "sha256": "23e3446130f8d84c2ad0a73f7a1c85fa1d2d07e635514c7affe046f5ce63c4e1"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Lovecoin.png",
+      "bytes": 23236,
+      "sha256": "3c1237a43ed4161814ad8c56c7ebbce770e3b1b69616c244c33e85aae92ddfcd"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/MHP.png",
+      "bytes": 13808,
+      "sha256": "a2b39b7eb3d7566798b0e3f546697184f242d1628d36a9dfe9ce52a1e2ca6ee8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Saic-GM.png",
+      "bytes": 18275,
+      "sha256": "3d3ea851eab5a73b1e4a10fa9707ea2cd219c5c3e2d5c9d06d21d5e02322d263"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Skoda.png",
+      "bytes": 49022,
+      "sha256": "fba9834d8baa27e73ebd68f36955a61f4d3c964c735b3a03bde0fd68ca307f9f"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/Zeekr.png",
+      "bytes": 14053,
+      "sha256": "32f0c628eac21a7b715b4b305033d57d4138cc72fe2852099a3d9bbe73c87c37"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/genesis.png",
+      "bytes": 53086,
+      "sha256": "353f8671dbcbc98e6c78b179f8eb3351aca0660beff7b7c0824b9180a9799a47"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/haidilao.png",
+      "bytes": 39290,
+      "sha256": "5a5cb7aa2133cdbaeac54dfe9dd83a2ee2f354240fdf2ab57e78b16321a5cb6d"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/jietu.png",
+      "bytes": 23977,
+      "sha256": "f991498fbc87f616e2190ef29460ef28b6eaff6417e16954a9596fc89b0d8c69"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/jili.png",
+      "bytes": 51250,
+      "sha256": "6ca138bca65b14be5833c06ad3c642da6a1d42483140a844570f9a1d7e13f38b"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/kaishu.png",
+      "bytes": 20644,
+      "sha256": "445cbd84c37f2fb9b7c3649c4a5cd0a075448838c790739f73c60c205d9ef140"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/lianxiang.png",
+      "bytes": 39204,
+      "sha256": "9e09c45e195fa60e9726b85be6d67b828ffde2151e49ce6039fb7b726e3c5bd1"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/meili.png",
+      "bytes": 46758,
+      "sha256": "c4f7b4dbb4edb06ab10db1fb202d45bdf2c751527f7d3cd6a6c32e523f1aa0c6"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/nezha.png",
+      "bytes": 30380,
+      "sha256": "88eb0ffe6533af76cf23f5b8a45ddf511bf4d4a8e364db0af7d57a57961f016b"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/nognfu.png",
+      "bytes": 35895,
+      "sha256": "50a8c787d972ce089e4692be39c12d9996b5f6988c639ddc9239b381fcbfc364"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/pandora.png",
+      "bytes": 50233,
+      "sha256": "1ec75a5576f5ec0fc9c71bf82065634efdd4502ef3092cebb8f8e61eb5946d66"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/porsche.png",
+      "bytes": 31609,
+      "sha256": "8eafd7031bf89b0f47ef4e4e0aad35de5868c2c696caf616f17fa318ff119986"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/samsug.png",
+      "bytes": 22287,
+      "sha256": "5e17c953dd127504c5f475a414abe8b44afa0da2c9a3955db3178aaf1e3833a8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/smart.png",
+      "bytes": 45397,
+      "sha256": "30284b38b8a1d4bb04705b835a8506ce9d8648ed85b4355146f34b33a8a2171a"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/tencent.png",
+      "bytes": 26644,
+      "sha256": "4d264daed93cdeaa903cfa057ccb90134d5e67acab97eb6fe907cb36f1b6dff2"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/tengxunchelian.png",
+      "bytes": 27051,
+      "sha256": "e1f67c111bcd7c20c160a1df424e0d3f6bb6062916cb59518f4cc9b6df944c26"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/volkswagen.png",
+      "bytes": 47570,
+      "sha256": "7d79b7954a52cc5aecf970766e424ceb28bb311846c1db5cdfc48cabca710282"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/xiandai.png",
+      "bytes": 33386,
+      "sha256": "e342839cf37aeb807c97409f57c9b46b9307a4d22ce89370f37717ffd31cec8c"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/xinren.png",
+      "bytes": 20519,
+      "sha256": "fc9bb74b78b0e8b877204e90ad0706a26ab50088e688900c0667ea5aae491391"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/yashilandai.png",
+      "bytes": 133727,
+      "sha256": "d0205e15f0df75dffbf54fee7af0b6b29b1b380a11a330417a1ca66c594dd5bf"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/yuancheng.png",
+      "bytes": 13557,
+      "sha256": "07253a09c5937a2fa72cd965b500d40a3b3c7297f8aa8940c6b738b3111c27ea"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/LOGO-flat/zhangtong.png",
+      "bytes": 24048,
+      "sha256": "aa2b19db4ebd4f69af339798dd10d2958b6c7164a4bc6a8ea62e614c16fe9ebc"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/SD/10.png",
+      "bytes": 462157,
+      "sha256": "3a6d00a5cff85a0e10826fbd7ea00d211b8f89a2844a58fef647ba828e5b7eec"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/SD/11.png",
+      "bytes": 352733,
+      "sha256": "09dcaaffc9774d3e17566f9019b31f0218496976eb0753af921fd4c6b8c24a46"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/SD/12.png",
+      "bytes": 275426,
+      "sha256": "39fb7d615b1d68a6d7b428d921959669d22d97c589a81e15f2a1430c73fe61e6"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/SD/7.png",
+      "bytes": 520694,
+      "sha256": "3607df71d308834bfa66f94582e1a69dc24cc770424e857df49abcda37b37049"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/SD/8.png",
+      "bytes": 257365,
+      "sha256": "e261f662ca26de202e41cf9432df5ccd1ae5e6f5fbc418d501b2fa6fd0f71405"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/SD/9.png",
+      "bytes": 246057,
+      "sha256": "75d3ba7321c677b75c384c872641824f170784db280ed725669d1b0ea88eada9"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/1.png",
+      "bytes": 601674,
+      "sha256": "cb5a3367ef89d7b80dcc45f57f1d7e81fca53dafd5268ac327433b76b5d5a916"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/2.png",
+      "bytes": 1299827,
+      "sha256": "51d9048cacc6e8d47ddf30e68821b531e8ca4c402b26118621f46b665c0b6795"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/3.png",
+      "bytes": 368709,
+      "sha256": "868bfd017d9d99f70f7b2520571c498ba92daf218e43aff268e400497a626e18"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/5.png",
+      "bytes": 385065,
+      "sha256": "3596c5fb526ee49c5ef06e4352e4f3e5bbb284874cc25e029d361c3e97dd548f"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/6.png",
+      "bytes": 1085818,
+      "sha256": "fd932b4a1faaa4e3330cdbb3646fdf07833d1021a2562bb252132b6127d81d61"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/7.png",
+      "bytes": 323560,
+      "sha256": "448606412e7889ab3b5d2e4996716210ee8c5e9f28c3d8fdf4df2c4edfcd591e"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/Train/8.png",
+      "bytes": 561763,
+      "sha256": "bf55acf6617c1a85847c6f82b6da1d09d4f93eb855242e0da523435d1c60e9a9"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UG/19.png",
+      "bytes": 171869,
+      "sha256": "ba6501b436d164e29d1e632445e50455eac4eef0f377a508a843cb1713094222"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UG/20.png",
+      "bytes": 196008,
+      "sha256": "db70d52d0abd8d0f003b8d03fc6c177c4f529aaf0c0a67ae7fb526f5355bfe84"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UG/21.png",
+      "bytes": 186690,
+      "sha256": "f17ad17db0f5d880451ff5fddab49e0c00ad8a04938aab51dec58662059ab9bf"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UG/22.png",
+      "bytes": 152444,
+      "sha256": "360c5d2f7c9ce928d2d6872d745afc0e7eb5a78358d79a220e5d0e7cfe445339"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UG/23.png",
+      "bytes": 282146,
+      "sha256": "1f21d15a7de5220c9b7a637fd1c681e2d32b4a29f5363ebc74cac7d090efffa1"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UXUI/1.png",
+      "bytes": 895961,
+      "sha256": "428dda1f70f077669873207616760b724eb3b31171ac5a6a1e7ebe413e273cb0"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UXUI/2.png",
+      "bytes": 467096,
+      "sha256": "68276c8cf2cd3bff8a404117581d20214964108abca7cc895aa6c74ed3c19f42"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UXUI/3.png",
+      "bytes": 333493,
+      "sha256": "5adb3a915e095c29d94cde82d583af6ff106eb63e0506869b794215febf0352e"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UXUI/4.png",
+      "bytes": 571895,
+      "sha256": "007baa9c6cc6a51c6ffefecc2857ecb229fae6beaf2d3eee837563bfe0a3cf75"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UXUI/5.png",
+      "bytes": 694559,
+      "sha256": "c42dd38da18fde897903adc09a1694da5e948fd3e563041118f4310d030c2d20"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/UXUI/6.png",
+      "bytes": 538933,
+      "sha256": "47f97d36ca0147496af1b21996593a004ceae28b4f2a678e3d7ef4cf381fa0f6"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/avatar_arthur.png",
+      "bytes": 18821,
+      "sha256": "aa47d0e030df0e03139f7a72e25ffd6cbc80fdcccb1c916322b183b20960cd6f"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/avatar_elya.png",
+      "bytes": 55622,
+      "sha256": "71ca8ed9653345f9ec85708092ddd09d61f42c5caeb83ecb06473422851c8b6d"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/avatar_maya.png",
+      "bytes": 48728,
+      "sha256": "ddec6c51e9424e15c874a2545685449e8fc8385c2ba815b2cb79ef6fabe56033"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/office/1.jpeg",
+      "bytes": 323180,
+      "sha256": "1ad937d11844d3bfd85c254fac8b10396a8779c34f91ae9ace900a32d206487b"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/office/2.jpeg",
+      "bytes": 296453,
+      "sha256": "0af8bef93ba9c42a81c722a14032cf417e5023e6c11fb0f929efdd994e0d4dc7"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/office/3.jpeg",
+      "bytes": 206079,
+      "sha256": "19b2b79b76d61c5add41d6a27fbdcbdc327e252e1254d3a4d562623453c54f19"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/office/4.jpeg",
+      "bytes": 234982,
+      "sha256": "820aff5dfd4ecbc743e7775aa1c2ca62cba9d8d2e4d681bfa9d8abf6f37c622e"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/office/5.jpeg",
+      "bytes": 269330,
+      "sha256": "9719c160be98dfca7282aecf3799710991d6e87e9a7df92a73e4663d3f7ae372"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/wubu.png",
+      "bytes": 4393,
+      "sha256": "35838a9ff4508681fa5fdd734a037331e4fb321aa435b370ef4d4b60ff8ec042"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/wuceng.png",
+      "bytes": 5879,
+      "sha256": "fa4cd6cf440abc629f36a676e4d162083ac9e35bd5276934136259578016f2ae"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/assets/topx/wuwei.png",
+      "bytes": 13408,
+      "sha256": "5339091d797fd2a83728c5b2992e36e6ef7acc6ba9dfefc844cdc4adf5bd4da5"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.001.png",
+      "bytes": 2143623,
+      "sha256": "aa2cd2567fb867dc9d28891396ee40a6d7bedd2852d4bf44384b2077e80ee9ed"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.002.png",
+      "bytes": 1036783,
+      "sha256": "8513cdfd948f6c3dabc6b66ae1d50ae8fc4080c99ed2d5fcb9bf704f8535d022"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.003.png",
+      "bytes": 1147187,
+      "sha256": "0c56b3ad8405f7dfabd08670a2c93980bf33bbd1f7ea14e25fac5a40cb599a97"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.004.png",
+      "bytes": 1167263,
+      "sha256": "85590958731cd5cba7d089cbe28a229d7b748296b3fde3f69853abb59008eeba"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.005.png",
+      "bytes": 2357997,
+      "sha256": "c09b6dc68e8a9687a22a7a73cd77251c53cf5a55a454ec53132a35a0975bf585"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.006.png",
+      "bytes": 1041533,
+      "sha256": "98053d6963808a569b7934a7c86cadcfd35d26559539e3977f78d57e6eb4b2c5"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.007.png",
+      "bytes": 1704138,
+      "sha256": "ee0cdde7d5f17ddbfb0e478be5b475b35ba2d68c9a63c96619e5cabb6bda8269"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.008.png",
+      "bytes": 992379,
+      "sha256": "52b69bceac91534e9d2c30ceba04f62a4df18ed885feb226339a450b408d5980"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.009.png",
+      "bytes": 2509519,
+      "sha256": "f3fb69eafa41309926325a3f5359a8acc745c28c7896d1c1c791b41991156f6b"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.010.png",
+      "bytes": 860556,
+      "sha256": "60f752248571f244531c455d2d1bb98202954a9862441b7e5f1b3c8815fac599"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.011.png",
+      "bytes": 1801485,
+      "sha256": "9d614d1bd26a530809db3568dfa6df812490087cb757c6bf565544db9f06fae2"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.012.png",
+      "bytes": 1842943,
+      "sha256": "727e5ecc9e0f3e24c09d5132869c1da57270f0eb6afcacac28f87af7d4d14ecc"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.013.png",
+      "bytes": 1195387,
+      "sha256": "229b2754dff5415ca9028b69a22a5e0f28522b4744f51df208d63ae42b759eee"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.014.png",
+      "bytes": 1557781,
+      "sha256": "2dda1fd6ab237934fd9f0c3f0031d32cfc3b52b8cddff7c0f198ded3187495d3"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.015.png",
+      "bytes": 1859389,
+      "sha256": "b9a8e6872b82229eba4a64ac4270a4bc3e602e58788fb8556c0bf421a26ff5dd"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.016.png",
+      "bytes": 1821400,
+      "sha256": "11f5da16fbba224a2569b604cf543cf27a44254535ba3fe929599a7028240ee2"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.017.png",
+      "bytes": 1789794,
+      "sha256": "480fdbdfc6d063cc8c5666271f243d3eb3597d31de8f5be94c165677a478503d"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.018.png",
+      "bytes": 1797280,
+      "sha256": "3390b0218059c9648352712d9e1291260eeb7a1c821227e19b6c9233f4ee1330"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.019.png",
+      "bytes": 2001926,
+      "sha256": "050b1047000deb120f4d30ba2fc3bc5923712b05d62032de8b15371d670e876d"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.020.png",
+      "bytes": 2024127,
+      "sha256": "5c83e6873e554d35f39a32fc9c88171b8ac260783d864961255c41610fd83856"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.021.png",
+      "bytes": 1230676,
+      "sha256": "6e8e27bfeb42d739991e0e3774d28f955180f317b3fe945bb3c348d2eb0d6fe8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.022.png",
+      "bytes": 2199504,
+      "sha256": "9a9565ad4cee278fa820d27234ffb7b097db435b9c6c52762cd788c3456048cc"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.023.png",
+      "bytes": 2081447,
+      "sha256": "b08827c5937a17919ac0fb8e8d34c73f5a3901ffee2e3f225614e8fe38e3b4c8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.024.png",
+      "bytes": 1209918,
+      "sha256": "ff4fb1c39b475fd0125c397c135f310297c990c15f9accd4cbbd7fb55afbd59e"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase/大众AppUIUX设计提案-20260605.025.png",
+      "bytes": 1500141,
+      "sha256": "dfd9adef4aa624922c00e105f589a582f6decfa587d7e9dec48c220aa1fabbe2"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.001.png",
+      "bytes": 2145640,
+      "sha256": "0c76ea8b1b0b77bab741f674a281f25a8a5b1e1aae2812189c94b6d720e3981a"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.002.png",
+      "bytes": 1047845,
+      "sha256": "0cba76af5de6b33aea446f5eee588ac1835a9f386469ed9aae354498500802ea"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.003.png",
+      "bytes": 1423609,
+      "sha256": "851d319b55d3690827ede1c9b25d4d9ee28cc704621bcf4a2b28be1ad5827704"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.004.png",
+      "bytes": 727095,
+      "sha256": "2070f81ed5a3fe42b8a81da957503a53c2a6fccf205a2e86f3436330ff443995"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.005.png",
+      "bytes": 1855307,
+      "sha256": "515656b150a4207e2ae7528e5d030806fa6a2b63203ed5c58b17554bac26dc48"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.006.png",
+      "bytes": 189214,
+      "sha256": "e4e6b6e8f77fcc765d0e5ac90c07b4482b831194083a64cf672b4ae822ca3ddd"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.007.png",
+      "bytes": 533650,
+      "sha256": "06f586045e2c6801baab8446d2b69be1a08b0e4243a34ad9c3827cd1d5db54e8"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.008.png",
+      "bytes": 396786,
+      "sha256": "7bc4988e20b1e0d72c8177bbe2d6cd0e49ba4109b686daffbc5990ab990e8e97"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.009.png",
+      "bytes": 720078,
+      "sha256": "f1eccf7944e76ca84744c0f75de8dbcda3ae27b33f8a869990ba5cc89e0f2c86"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.010.png",
+      "bytes": 449785,
+      "sha256": "c803d1573a63a08933add046877fd8696171e5e9261a41ef581e1f3cf8251630"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.011.png",
+      "bytes": 542342,
+      "sha256": "5ed2aa9f435aa4e2e53aebf2106e935d2d7c0d74a85d04f794594b400aa4435c"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/hmi&designsystem/hmi&designsystem.012.png",
+      "bytes": 1305957,
+      "sha256": "da465d94dc9065c314884b4f91bb0d4ae9eeb8458b19eab7b9b616304320f4be"
+    },
+    {
+      "file": "assets/topx-import/images/topx-about/image/showcase2/video/AIdesignsystem.mp4",
+      "bytes": 31108003,
+      "sha256": "d907fb723d5bfc7af1898a3363da2e81c665eb83e365beda7a833599a43b5fd4"
+    }
+  ],
+  "localRuntimeFiles": [
+    {
+      "file": "assets/topx-import/vendor/0031a602edf99ac1038b.woff2",
+      "bytes": 4168,
+      "sha256": "e9c42e9aad5bf74da01a810f8777a1ce45d924c4f28faf3a19b046b8f813321c"
+    },
+    {
+      "file": "assets/topx-import/vendor/04b9632a1dda5139b31a.woff2",
+      "bytes": 9752,
+      "sha256": "b4f90459adf4851575a46d9a492c17ee34c97fe40d56979521de67d1ee77d75a"
+    },
+    {
+      "file": "assets/topx-import/vendor/06f132490dd91ab4b6d1.woff2",
+      "bytes": 51692,
+      "sha256": "add8a0bfe4ac000894bc5bc115f7bc6aa26d4a8b52c1835c15c880c503ae2ec2"
+    },
+    {
+      "file": "assets/topx-import/vendor/087aa3b1c45e43fea251.woff2",
+      "bytes": 39096,
+      "sha256": "4f9a99a8d9e893c18580b6a48fe1ba08d33eaa610e62b0075cebcde4d8b6d7eb"
+    },
+    {
+      "file": "assets/topx-import/vendor/0b323d299be3e492392a.woff2",
+      "bytes": 62464,
+      "sha256": "fbd62ca155ea7a785493b418c7076493d3ed73acc581f0e4dfbb7cf675f98043"
+    },
+    {
+      "file": "assets/topx-import/vendor/0ea8344d4c65455f1bfb.woff2",
+      "bytes": 9732,
+      "sha256": "512458b32bf452ac0e4b33fd6277bf4f07821acefb59db2d1498aa107679a1a6"
+    },
+    {
+      "file": "assets/topx-import/vendor/0fbef778a5181b9ae87d.woff2",
+      "bytes": 9552,
+      "sha256": "af7cf6d2b897ec453acdcdacde4e9bcc8410718af5914de865b453e09f10eebc"
+    },
+    {
+      "file": "assets/topx-import/vendor/1234c639df6b6186795a.woff2",
+      "bytes": 42028,
+      "sha256": "75978a089957153f0714dcff4594f6469893395a343a360c0bf86a96e17d7c8a"
+    },
+    {
+      "file": "assets/topx-import/vendor/133780a7eebb2d6d4cde.woff2",
+      "bytes": 7908,
+      "sha256": "113ed2e5fe033476c8da28cf8608dd374d29e144871749489d9a6b4731f85a62"
+    },
+    {
+      "file": "assets/topx-import/vendor/182bb234a8e880a1da15.woff2",
+      "bytes": 50752,
+      "sha256": "4b74cab2d8e2b3c07b050fcbde8adc41a6193bbdb78c32001491d2950b5e6956"
+    },
+    {
+      "file": "assets/topx-import/vendor/1bfcb32d0e0d0ebca262.woff2",
+      "bytes": 33400,
+      "sha256": "2760361e7fd0e0ca8a5c671f684a1e908afbf8be519da247fc5e0926711e960b"
+    },
+    {
+      "file": "assets/topx-import/vendor/1e4aedb86973eef258af.woff2",
+      "bytes": 11388,
+      "sha256": "1b09d45bc4fa14fd7164723c52b997fb0db464630adad7baeef05fabd02a1155"
+    },
+    {
+      "file": "assets/topx-import/vendor/2505a8c3358756c7ddab.woff2",
+      "bytes": 46820,
+      "sha256": "ee2c85ff2b5207630bf4cb863ec5ef3992d28f2bbbea0a905a861cbd63dde4b5"
+    },
+    {
+      "file": "assets/topx-import/vendor/250690b8262296a056b2.woff2",
+      "bytes": 45988,
+      "sha256": "2db38a16cd11d3d80c8186afd70f57aa833f341721aa487fc23c0accda01ef7d"
+    },
+    {
+      "file": "assets/topx-import/vendor/277a3c504512e6652daf.woff2",
+      "bytes": 3752,
+      "sha256": "3045d947c7d78678a5ae0c4b356ec0bda8c8d8513599b9702ecdc1190e90136f"
+    },
+    {
+      "file": "assets/topx-import/vendor/27805df98919c53e89ee.woff2",
+      "bytes": 51788,
+      "sha256": "1e0821cd2e0bbd587e4e7417109ec3656f2480d0e961a7ddfa60e0dcdb3b4520"
+    },
+    {
+      "file": "assets/topx-import/vendor/295785b51ad41eb4445b.woff2",
+      "bytes": 65184,
+      "sha256": "de53fb4fed079a6270971a5a4f20e8501191ffd8846a3cbfbc19c3f1d3fd6925"
+    },
+    {
+      "file": "assets/topx-import/vendor/30edf00e4167d6d584ea.woff2",
+      "bytes": 6076,
+      "sha256": "83ba98faa9841f06f533f25a657405c19b93041ee7400f4a0f8664ab35ff68c4"
+    },
+    {
+      "file": "assets/topx-import/vendor/32457f63fd67a5663e27.woff2",
+      "bytes": 8592,
+      "sha256": "f8f2f31e0d4c161b826c4f3622a44913934b0dd050151b51bc4580879e23216e"
+    },
+    {
+      "file": "assets/topx-import/vendor/342b94066068af11d978.woff2",
+      "bytes": 32672,
+      "sha256": "a999e009fdcd0f939c138e04043b3b2ad083b26252b644e8f94c083d48b77af0"
+    },
+    {
+      "file": "assets/topx-import/vendor/362b24ed186711499568.woff2",
+      "bytes": 48256,
+      "sha256": "a7f1e42cbf1209626de1ebea6241482aae14f50bf60020a3b969104c226bbadb"
+    },
+    {
+      "file": "assets/topx-import/vendor/3a121bf9370400e96291.woff2",
+      "bytes": 47320,
+      "sha256": "4136c39ad0909016b4eb11c6705ba6ff75e0af6eeddf9cc0908120b2897f95ab"
+    },
+    {
+      "file": "assets/topx-import/vendor/3dfce9b6d915e1b96772.woff2",
+      "bytes": 45460,
+      "sha256": "f2099ad4a19de114d46b3c4d32353240f885ec76c09b95e65d15e36090d56add"
+    },
+    {
+      "file": "assets/topx-import/vendor/3e45fce238c8bfee4417.woff2",
+      "bytes": 54028,
+      "sha256": "2d43f90aef16dde8420af269b952483ec67474f7b729a8d689f6b2bf77bca558"
+    },
+    {
+      "file": "assets/topx-import/vendor/3e63a10f03c0fb575c97.woff2",
+      "bytes": 64264,
+      "sha256": "8fd5870c4b22c2015c5a54a02ea9fec7c0102abff26599cf4b03cd2aaf3f58c5"
+    },
+    {
+      "file": "assets/topx-import/vendor/3f239edb929a5965672a.woff2",
+      "bytes": 36216,
+      "sha256": "b7d51765c99c0ecb44ba17ac44d35f231e6662afcb5f773064cac2ae67bbe8bb"
+    },
+    {
+      "file": "assets/topx-import/vendor/41c9ba4a0456a5e3b3e9.woff2",
+      "bytes": 41408,
+      "sha256": "8c2c0472d514eabb192f3c2c47fcb8c7e33895a3a96a0e1b021239cca115e453"
+    },
+    {
+      "file": "assets/topx-import/vendor/42dd36d225f1dd981eac.woff2",
+      "bytes": 50644,
+      "sha256": "d5683769e4748479ff987ec25234b997e75d67795279c8740625801ec3f84dc3"
+    },
+    {
+      "file": "assets/topx-import/vendor/45fda5d5f479fb9862f9.woff2",
+      "bytes": 9664,
+      "sha256": "3d483f5a29464e66102be7eccbecc5789cc413aefcdbd2b411fff907c54012f6"
+    },
+    {
+      "file": "assets/topx-import/vendor/4eca279fff697abd7e02.woff2",
+      "bytes": 61592,
+      "sha256": "dbe0b5a015af24b6708bf24fdb477f68b7085ece81f2e333c00b24815a90b68c"
+    },
+    {
+      "file": "assets/topx-import/vendor/4ef8c2b6f4f87c5c2667.woff2",
+      "bytes": 56224,
+      "sha256": "a4b3be19a7a70889fd7a334d1b1573bdef8b20189f99b1c05a5f1aa044cd7cf3"
+    },
+    {
+      "file": "assets/topx-import/vendor/53d1478ca7e3c5ecbab7.woff2",
+      "bytes": 47480,
+      "sha256": "b287c69afa5039a593ac30765c362fb3cf4b8e397de66d5e11b931df8a4ca4e8"
+    },
+    {
+      "file": "assets/topx-import/vendor/5427d67a1c21829e1939.woff2",
+      "bytes": 54408,
+      "sha256": "9bab402ba033334906b2478832ca6622fb382e97bbbe51a12df9065625e9497e"
+    },
+    {
+      "file": "assets/topx-import/vendor/5597b37a3ca4114c335d.woff2",
+      "bytes": 47404,
+      "sha256": "f62b9ab15b8bef2bcb3529008cefd25c12ef804e0cf88d01d33be1441bb43d0c"
+    },
+    {
+      "file": "assets/topx-import/vendor/582313360ca3ba65fb65.woff2",
+      "bytes": 46456,
+      "sha256": "356fe3740509fe66b6265db7b0f60e7a4485e1b7719c004f8abf3d642d52d747"
+    },
+    {
+      "file": "assets/topx-import/vendor/592cfde6f513c72c2d48.woff2",
+      "bytes": 47748,
+      "sha256": "7bb430b6f7a4cb6a6f3d946c2bc0571150b4601dd12a8792a140f2845d88bd70"
+    },
+    {
+      "file": "assets/topx-import/vendor/59a1d2c2d092aa7bd67f.woff2",
+      "bytes": 60196,
+      "sha256": "35dddbc7b5c78f1dfaee0c9eb8852432a46fee2e9b05ede476b9c47890fa1ed4"
+    },
+    {
+      "file": "assets/topx-import/vendor/5c9d67c14eaa264cdf4c.woff2",
+      "bytes": 45076,
+      "sha256": "a0cf1ee49edfa5e58bac8b599e0005f2a98945eee65205166c8849fa3a41e699"
+    },
+    {
+      "file": "assets/topx-import/vendor/60c42b92d05da6a97df2.woff2",
+      "bytes": 11324,
+      "sha256": "6689c10783e90ce2e3ad11bce8b33a05deecde83ad6561a63f50dcc120c92dc4"
+    },
+    {
+      "file": "assets/topx-import/vendor/61be096922acea07cb2c.woff2",
+      "bytes": 53352,
+      "sha256": "c044d116dc8f655dd794a7d87eaa7dfe9a9371ddf1eef99af0e37b72f47475ee"
+    },
+    {
+      "file": "assets/topx-import/vendor/64e94e61f41c234107a1.woff2",
+      "bytes": 64332,
+      "sha256": "43196b8058bd55a6ac484704118b5e6196d0ed6ec3265b2bdbda7bf888f120fc"
+    },
+    {
+      "file": "assets/topx-import/vendor/661e8dd1879e64f98b28.woff2",
+      "bytes": 60508,
+      "sha256": "f81693a776e30ff9a45567eaa15d9a0bed038649007a61e75ecd0e780ab257c7"
+    },
+    {
+      "file": "assets/topx-import/vendor/67dc236ec671c7f57201.woff2",
+      "bytes": 4116,
+      "sha256": "1ab5cb4b90a56d6031db3618250a1f1bb52a275df5a0ec9ae8e62686550f1af4"
+    },
+    {
+      "file": "assets/topx-import/vendor/692e00d338f2164a2f48.woff2",
+      "bytes": 41304,
+      "sha256": "f5bc6961ea42aee6c8c7669c52485c7e4682c3e189eb478dc9295f9c2965ea94"
+    },
+    {
+      "file": "assets/topx-import/vendor/6a637665971b1aa1ca5f.woff2",
+      "bytes": 45884,
+      "sha256": "4b594f04215780f690da15990ef2a1e5ac82f2f3a4d9cb91713d83d379c983f6"
+    },
+    {
+      "file": "assets/topx-import/vendor/6b3ed176a8f43a64e5d4.woff2",
+      "bytes": 45672,
+      "sha256": "03aa9df5058c995bb5805907cc35bd159b00f77e4aea30e7df68f7b39acbd69d"
+    },
+    {
+      "file": "assets/topx-import/vendor/6db955826ed1b3aaf84b.woff2",
+      "bytes": 62552,
+      "sha256": "5b91a58010929377e94cd5c64c26c57b10a417687371138ef77627b907370bb8"
+    },
+    {
+      "file": "assets/topx-import/vendor/70d25b91cae6d0876dac.woff2",
+      "bytes": 10800,
+      "sha256": "9e1f1f766eb3b9e4f5b6f0bfa525789a43bb83f636a93a034ed66c93dac2f0ea"
+    },
+    {
+      "file": "assets/topx-import/vendor/7114c2718ba62eae3ec4.woff2",
+      "bytes": 9464,
+      "sha256": "e0c8e616bda27642f4c3cebaecff6525d901e73afc8a227cbbb0f2af4810f300"
+    },
+    {
+      "file": "assets/topx-import/vendor/775e0bbc135e230e2bbb.woff2",
+      "bytes": 47964,
+      "sha256": "531d6a5dc22f7b69084100c07a9caa07724910703f7234e8e36603b47adb25b8"
+    },
+    {
+      "file": "assets/topx-import/vendor/7ad06cb3a622050a18e2.woff2",
+      "bytes": 16000,
+      "sha256": "301b2658e1f2bb6c1c226291750c79ceaf97b93e3dfb5def70f7d5459e656381"
+    },
+    {
+      "file": "assets/topx-import/vendor/7b11bd7a5ebc6993edb9.woff2",
+      "bytes": 2056,
+      "sha256": "adbe40605d1781449c8eb55df80bb53f52f331e97ea0d35fe1c2d53a6034d881"
+    },
+    {
+      "file": "assets/topx-import/vendor/7bd9b5005e38b875fe9c.woff2",
+      "bytes": 58440,
+      "sha256": "2a169d8dc2ebf18d4ba3a646b7926e2ea8f03371daa8a33aa5aa4e222a30fcb4"
+    },
+    {
+      "file": "assets/topx-import/vendor/830206359ee55499c7ed.woff2",
+      "bytes": 76236,
+      "sha256": "6d088e37bdc27339bb4c82d4bfe0966849df0cef5872fc99b81025f2488f42d8"
+    },
+    {
+      "file": "assets/topx-import/vendor/83cf62a26a8e40b325c2.woff2",
+      "bytes": 8108,
+      "sha256": "c3d4250403511b3fae48d031c22ecfe15696209abc9576f86a810e844d32bdc3"
+    },
+    {
+      "file": "assets/topx-import/vendor/87349d1ef0c1fc21779b.woff2",
+      "bytes": 63684,
+      "sha256": "b21735210b7eee7a48d74426275c0c6ba8f81cc9049b147a8222e25529feef00"
+    },
+    {
+      "file": "assets/topx-import/vendor/894e9565a2c2bcf402a2.woff2",
+      "bytes": 55612,
+      "sha256": "dbbdc3ebf4296eacf3e96da6872d4eb1985a7e2040211a8112e76e98968bce04"
+    },
+    {
+      "file": "assets/topx-import/vendor/899588dac53382886cbe.woff2",
+      "bytes": 57696,
+      "sha256": "58f780a2d2b3f293d50b1a3b7026a812273d1923af861a5046ff0f94d5335032"
+    },
+    {
+      "file": "assets/topx-import/vendor/8a184be5766d080741d3.woff2",
+      "bytes": 46420,
+      "sha256": "cb019c3783d8da86144e2cc42b718dbe592ececafe2640ca77ebb6c9082c60e2"
+    },
+    {
+      "file": "assets/topx-import/vendor/8bfb4ed5f2802fdfa289.woff2",
+      "bytes": 7196,
+      "sha256": "c973e4713ca031d7f2d154bfdeb111add88df7ae88dcdab98e8ba70228636362"
+    },
+    {
+      "file": "assets/topx-import/vendor/937d2a92c438c22fe84b.woff2",
+      "bytes": 61192,
+      "sha256": "d32e7ca8037160ed0dabff758b75da2a39722fbc49567bb1dc11436da39d61f7"
+    },
+    {
+      "file": "assets/topx-import/vendor/93e8611f845c9daab0c7.woff2",
+      "bytes": 55964,
+      "sha256": "c1fc78539235f6468a2be89b59fba2a2316afad88dc2e1f602aeab5afebda98f"
+    },
+    {
+      "file": "assets/topx-import/vendor/943e38c3e8f601f54962.woff2",
+      "bytes": 52800,
+      "sha256": "98f590f9f68914d4e439e6151a85a4f1cba30a66e904305a74f81a3f470dd044"
+    },
+    {
+      "file": "assets/topx-import/vendor/966de64f29cd79d7fed3.woff2",
+      "bytes": 9272,
+      "sha256": "3d0d06b73960ab03119d5502142dae3a408ad815d8efbc7d9a016735fd654d80"
+    },
+    {
+      "file": "assets/topx-import/vendor/97168be8b07b330f1c83.woff2",
+      "bytes": 51668,
+      "sha256": "c19eb125aee260696faefab99bea783f62279d9d763d45a316a62770644bfe31"
+    },
+    {
+      "file": "assets/topx-import/vendor/97a2c11257080057ef36.woff2",
+      "bytes": 13216,
+      "sha256": "2518e8eb97cd2b36dbf380d085e47bbc0df5c32fc6adc32fe1ca6edce192cee0"
+    },
+    {
+      "file": "assets/topx-import/vendor/97fe25304d91f5c8a453.woff2",
+      "bytes": 56212,
+      "sha256": "2938d56727e9fe32bd83c6410aef59ed9af9528f23fa224a3413538d8231a842"
+    },
+    {
+      "file": "assets/topx-import/vendor/9d97d7d921591dc44085.woff2",
+      "bytes": 57940,
+      "sha256": "81643939573a897901647110fcd7dbc0315beb87979a2c0ba56fb50da012755c"
+    },
+    {
+      "file": "assets/topx-import/vendor/a0a979815728934198f7.woff2",
+      "bytes": 47364,
+      "sha256": "5a35370c68dbb4ce5b263b4a8326513f4ab94337f66197dca1b2810f3de9a7a9"
+    },
+    {
+      "file": "assets/topx-import/vendor/a248fc31fc46f1ca8bc7.woff2",
+      "bytes": 41704,
+      "sha256": "0af4fd643eb6e631776dd62b433c259ba73c36f93c7e3f358b8106a8761f1e7f"
+    },
+    {
+      "file": "assets/topx-import/vendor/a2df4394d40c69e79087.woff2",
+      "bytes": 54432,
+      "sha256": "72d3f5812086c592a09fca4584779f59ad6349c43208922efe84347c915c0957"
+    },
+    {
+      "file": "assets/topx-import/vendor/a6a2ee423c29ecd33a98.woff2",
+      "bytes": 60852,
+      "sha256": "220acde2a122a7608737ce22da353b6788aa79af2bed9ded842cbbe446694540"
+    },
+    {
+      "file": "assets/topx-import/vendor/aaa3e977b91d795e6706.woff2",
+      "bytes": 53836,
+      "sha256": "96d17ca1177682c2073ac7f905d1cc529ba43495275f93391e45f663039cb43d"
+    },
+    {
+      "file": "assets/topx-import/vendor/ab362ffae887c2fee56c.woff2",
+      "bytes": 52744,
+      "sha256": "9b749147b8cb1aafb56c2515cfd804ff5022b13e29d1803640a12361899b0174"
+    },
+    {
+      "file": "assets/topx-import/vendor/ab8b20813efef881ab22.woff2",
+      "bytes": 56636,
+      "sha256": "ce48c8f42ed1659df11fa8c9d3d57596afb5383d3537e1a70c836b2cc699db1a"
+    },
+    {
+      "file": "assets/topx-import/vendor/adcf1d6b6049037ea78c.woff2",
+      "bytes": 43324,
+      "sha256": "e90d33efb8e09c9a4d4c061f59c035fa8ebd6d8fe3824c29eb1abfc0d7e9d9c1"
+    },
+    {
+      "file": "assets/topx-import/vendor/b2bdec2cb6118b2cfd1c.woff2",
+      "bytes": 47068,
+      "sha256": "dfa871e4db4e5582d077c6be55222da33ac6e8f39cd33e6ed8f7fdd058b796e4"
+    },
+    {
+      "file": "assets/topx-import/vendor/b44dd062e162016197ea.woff2",
+      "bytes": 46736,
+      "sha256": "e459c174c5fd1d360072fab540c2d833f8d3350a927b01cca3f88148aaec3cf7"
+    },
+    {
+      "file": "assets/topx-import/vendor/b71cdcc854457dfa5d2b.woff2",
+      "bytes": 48968,
+      "sha256": "5dd5e84947322ad943769aa36d9134b8233fa4221e542babe98b64f824d79c6f"
+    },
+    {
+      "file": "assets/topx-import/vendor/b86f1feb88de3d16dda6.woff2",
+      "bytes": 55500,
+      "sha256": "cea85861c06f2116541c421f5ddef5e2fff1b91f004e48fac8af204b8bac8486"
+    },
+    {
+      "file": "assets/topx-import/vendor/b9367411ba0435e874c7.woff2",
+      "bytes": 57436,
+      "sha256": "9efef22fce6ed4d723ce957f7616e6c280689406b54f3c89bfd8833e3a0312e7"
+    },
+    {
+      "file": "assets/topx-import/vendor/c302abfebde67863361b.woff2",
+      "bytes": 36656,
+      "sha256": "59b1d13bedcf5c12a08ab972040bbc1d8eab7e40cf582b088997f5d08eca068d"
+    },
+    {
+      "file": "assets/topx-import/vendor/c32884fdc52051e34f6f.woff2",
+      "bytes": 41360,
+      "sha256": "5e7eeacc84fb0e14511ba8b5ac81cf4d3203127e554d90999edd8087f56698b2"
+    },
+    {
+      "file": "assets/topx-import/vendor/c37aeef0ba54627c7ec2.woff2",
+      "bytes": 26732,
+      "sha256": "d7b2b43c6cf022f319e90b568557f60f0b7058ab9a1b60cce599df090922cec3"
+    },
+    {
+      "file": "assets/topx-import/vendor/c3ea250bb323911f43f3.woff2",
+      "bytes": 52252,
+      "sha256": "3a2247284b74fa6a2ccd10107365f259a00744041551363476b92318f434339e"
+    },
+    {
+      "file": "assets/topx-import/vendor/c3fc1420875b63c09817.woff2",
+      "bytes": 50028,
+      "sha256": "d81380d9dd8d05680d3d2ba7fa9a831473f7d340b6ce32af11063b4d73118ca3"
+    },
+    {
+      "file": "assets/topx-import/vendor/c764af3a25d81d05268c.woff2",
+      "bytes": 53400,
+      "sha256": "3562cf3416a92cb9f2831407857ff1b70f0f14e66671f55fc818fa2a8411d192"
+    },
+    {
+      "file": "assets/topx-import/vendor/ccd4d669a764cc1ae386.woff2",
+      "bytes": 43776,
+      "sha256": "9692ba2d33aa4c795956987e14366575ecbc352981ae6a7114bd457727cddd93"
+    },
+    {
+      "file": "assets/topx-import/vendor/d34f57b9eec5dc857855.woff2",
+      "bytes": 52588,
+      "sha256": "f566efbed79d24085d19f7b6eac7adff4ab01a5dd66db0c53d4a847c8816c531"
+    },
+    {
+      "file": "assets/topx-import/vendor/d5751e0f253f9c5ecccc.woff2",
+      "bytes": 34940,
+      "sha256": "7150c0ec5ad356453013d11affec1fbab95de0dd2dcecb043b4f1cb7f87c4ba4"
+    },
+    {
+      "file": "assets/topx-import/vendor/d91574944b7af791bae8.woff2",
+      "bytes": 8948,
+      "sha256": "0911100b53608b380eab7bf0f879a5418e6a0839968e75424055e3c0cb3189b9"
+    },
+    {
+      "file": "assets/topx-import/vendor/db36de44f24c3c666a7f.woff2",
+      "bytes": 32440,
+      "sha256": "475a845fd23f4cbedac5c89189133462ac3e4f76adae2ba5f464c49b9f27c929"
+    },
+    {
+      "file": "assets/topx-import/vendor/dd22f443d68619f546d5.woff2",
+      "bytes": 57432,
+      "sha256": "32555d5143d763f175af8fc718faf83d39db9fe0c108c41c1bb5abc8331c0e58"
+    },
+    {
+      "file": "assets/topx-import/vendor/dd7327a0c8640295e8bb.woff2",
+      "bytes": 32440,
+      "sha256": "adcf9fc8f639e955c89082a77f818c98f7b909f05a6fdf875dd0174613801123"
+    },
+    {
+      "file": "assets/topx-import/vendor/dd8c9b573df6ef49facf.woff2",
+      "bytes": 3408,
+      "sha256": "57a0369c4b77675ba1a1fb082ddbe1e7295734774420d5327b83a79af7edae75"
+    },
+    {
+      "file": "assets/topx-import/vendor/dfe7cd3d5a7c7a7a46d5.woff2",
+      "bytes": 67416,
+      "sha256": "6434ae9a8b511ac4661ae9edc7b1848c15cb13c65d4e1ec48e8b69a4c80174e3"
+    },
+    {
+      "file": "assets/topx-import/vendor/e2769a819377577a159b.woff2",
+      "bytes": 41140,
+      "sha256": "1195229dca099d5129fac3f4a4a8abbd6e60a454980bf1ae1897543a2284475a"
+    },
+    {
+      "file": "assets/topx-import/vendor/e6a9661669a4cb8c1d95.woff2",
+      "bytes": 24936,
+      "sha256": "71b55199d1490a0c4ba7795ee1adb6460c2235454809d24b17a93d61c2d131ff"
+    },
+    {
+      "file": "assets/topx-import/vendor/e72cc5fb43d9d4f3a204.woff2",
+      "bytes": 41448,
+      "sha256": "640eba7a58c43bc7642f1bb1a402e831daad1b9e57d1a86f3169f36c212be619"
+    },
+    {
+      "file": "assets/topx-import/vendor/e762a8ae57bbef75933e.woff2",
+      "bytes": 61324,
+      "sha256": "fbed7260234ad0056ecd2c729e3896d00678322d9db9d177f41ccc120264d3e6"
+    },
+    {
+      "file": "assets/topx-import/vendor/e7ca582f2ed118410605.woff2",
+      "bytes": 50508,
+      "sha256": "b6baabe9aaac2371672ce830f078a90e0fb57dae37ef0926c61a11bc41fbafd3"
+    },
+    {
+      "file": "assets/topx-import/vendor/ea59cc674f582af3685c.woff2",
+      "bytes": 52432,
+      "sha256": "52d01e2db91fdaabb65c1c1f931b53a141fab818ec1e7ecca29742fef6c61d3c"
+    },
+    {
+      "file": "assets/topx-import/vendor/ea6708d858b57f630be3.woff2",
+      "bytes": 43256,
+      "sha256": "7c23510d150928c1d41605a433f47923a6763a2c98675b02c71c16f3fa876a22"
+    },
+    {
+      "file": "assets/topx-import/vendor/eaed6edb42bb88ef98eb.woff2",
+      "bytes": 57560,
+      "sha256": "ffc12c1cfc6d27bf9c76e32d31f04cbc6db87a0eb502e4ccecbbee6f3b011ff6"
+    },
+    {
+      "file": "assets/topx-import/vendor/edbe07582bd2e47e8483.woff2",
+      "bytes": 62472,
+      "sha256": "369278225da93c7bda480f501d7ca9f004acaff1bdd3d60df874eddaae27f69b"
+    },
+    {
+      "file": "assets/topx-import/vendor/ee0e1add206186370764.woff2",
+      "bytes": 49008,
+      "sha256": "ee44006cb7c5a9dd0786f97a246a07717511483090c7cbd4354795dddb157a15"
+    },
+    {
+      "file": "assets/topx-import/vendor/ee66dbf9b476164247e2.woff2",
+      "bytes": 9916,
+      "sha256": "6a1a698b9a7fe536169d8f69c6d1c2d23c975816db7cec2345ae41a81cc544ca"
+    },
+    {
+      "file": "assets/topx-import/vendor/f38e4af647f60db9ff94.woff2",
+      "bytes": 19996,
+      "sha256": "62e9d990f68bf1921eec30b7a19a9bd64af5dc5af0964246a1673920589cbb92"
+    },
+    {
+      "file": "assets/topx-import/vendor/f4c405283a2455bb680a.woff2",
+      "bytes": 58096,
+      "sha256": "ce6a9f5fc5666236b9481e5d93aba8fac485a933a2f024c9345d031cbca40c4a"
+    },
+    {
+      "file": "assets/topx-import/vendor/f8c83a880a247a7233e5.woff2",
+      "bytes": 41320,
+      "sha256": "e7fccadb948a87765794c78194d86704802d91b61d4da04614a948eb2e0ecb41"
+    },
+    {
+      "file": "assets/topx-import/vendor/fc9384f64b5c3d1034bc.woff2",
+      "bytes": 52368,
+      "sha256": "5fc65f704d01095033e6c459682bdc993714bd4ee0734d3d1e49286648173987"
+    },
+    {
+      "file": "assets/topx-import/vendor/fcb5bc3e8458798e689e.woff2",
+      "bytes": 14032,
+      "sha256": "276306893b7443a20d4bb7dc54171617089c88eda46e100a3e7e97ce9f6eb77c"
+    },
+    {
+      "file": "assets/topx-import/vendor/fe0cfca799a3a828e0a5.woff2",
+      "bytes": 58920,
+      "sha256": "9f92796490e4baf1c7a3e431351def75097a4ef211d0903ef081932a95235046"
+    },
+    {
+      "file": "assets/topx-import/vendor/gsap-3.12.5.min.js",
+      "bytes": 72214,
+      "sha256": "28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087"
+    },
+    {
+      "file": "assets/topx-import/vendor/topx-fonts.css",
+      "bytes": 520606,
+      "sha256": "26a0a2dcd4be04397007109970fcb4b5db71ab8bdeb34ee6578f264e95a6fe45"
+    },
+    {
+      "file": "assets/topx-import/about-topx.css",
+      "bytes": 56001,
+      "sha256": "deb71bdf1e2299094ce67186d48dcb8a65c2b9373929427d1548bd4c2c28c80d"
+    }
+  ],
+  "integrationChanges": [
+    "媒体路径本地化",
+    "字体及GSAP本地化",
+    "接入现有播放器与媒体启停",
+    "按用户要求取消翻页与进入时淡入/上移动效"
+  ]
+}
